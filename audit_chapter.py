@@ -124,10 +124,11 @@ def video_objects(html_text):
     return out
 
 
-def audit(ch, cfg, A):
-    chp = os.path.join(BASE, 'chapters', f'chapter-{ch:02d}.md')
+def audit(ch, cfg, A, base=None):
+    base = base or BASE
+    chp = os.path.join(base, 'chapters', f'chapter-{ch:02d}.md')
     if not os.path.isfile(chp):
-        chp = os.path.join(BASE, 'chapters', f'chapter-{ch}.md')
+        chp = os.path.join(base, 'chapters', f'chapter-{ch}.md')
     meta = parse_md(chp)
     w = meta['word']
     dom = cfg['domain'].rstrip('/')
@@ -158,12 +159,21 @@ def audit(ch, cfg, A):
     # false FAIL on all 57 sweep chapters ch12-68, first hit ch62 'because')
     sid = (meta.get('short') or '').strip()
     if sid and vid:
-        A.check(f'short toggle {sid}', '<details class="short-toggle">' in html_text)
-        m = re.search(r'<details class="short-toggle">.*?</details>', html_text, re.DOTALL)
-        # 11.11: short embed renders as a click-facade div (data-vid), legacy
-        # builds may still carry a real iframe (/embed/) — accept both
-        A.check('short inside details', bool(m and (f'data-vid="{sid}"' in m.group(0)
-                                                     or f'/embed/{sid}' in m.group(0))))
+        # 25.11 (#85): legacy chapters (pre-toggle template) rendered the
+        # quick-lesson as a plain embed — hard-FAILing them on 'short toggle'
+        # audited history instead of the build. Missing short still FAILs.
+        if '<details class="short-toggle">' in html_text:
+            A.check(f'short toggle {sid}', True)
+            m = re.search(r'<details class="short-toggle">.*?</details>', html_text, re.DOTALL)
+            # 11.11: short embed renders as a click-facade div (data-vid), legacy
+            # builds may still carry a real iframe (/embed/) — accept both
+            A.check('short inside details', bool(m and (f'data-vid="{sid}"' in m.group(0)
+                                                         or f'/embed/{sid}' in m.group(0))))
+        elif f'/embed/{sid}' in html_text:
+            A.warn(f'short toggle {sid}', 'legacy plain-embed template (no <details>)')
+        else:
+            A.check(f'short toggle {sid}', False, 'no toggle and no embed')
+            A.check('short inside details', False, 'no toggle and no embed')
     elif sid:
         A.check(f'short quick-lesson {sid}', f'/embed/{sid}' in html_text)
     # 7 VideoObjects
@@ -235,9 +245,23 @@ def main():
     if not mode:
         print(__doc__); sys.exit(2)
     cfg = json.load(open(os.path.join(BASE, 'config.json'), encoding='utf-8'))
-    state = json.load(open(os.path.join(BASE, 'state.json'), encoding='utf-8'))
+    # 25.11 (#85): a CWD/root copy reads its own stale state.json (ch71 while the
+    # clone was ch78+). The live truth is the book850_gh clone — resolve
+    # state/config/chapters from it first, fall back to the script's own dir.
+    state_path = os.path.join(BASE, 'state.json')
+    for cand in (os.path.join(BASE, 'book850_gh', 'state.json'),
+                 os.path.join(os.path.dirname(BASE), 'book850_gh', 'state.json')):
+        if os.path.isfile(cand):
+            state_path = cand
+            break
+    tree = os.path.dirname(state_path)          # clone tree: state/chapters/config
+    cfg_path = os.path.join(tree, 'config.json')
+    if os.path.isfile(cfg_path):
+        cfg = json.load(open(cfg_path, encoding='utf-8'))
+    state = json.load(open(state_path, encoding='utf-8'))
     ch = only_ch or int(state['last_chapter'])
-    A = audit(ch, cfg, Audit(mode, root))
+    print(f'-- state: {state_path} -> last_chapter {ch}')
+    A = audit(ch, cfg, Audit(mode, root), base=tree)
     fails = [r for r in A.results if r[0] == 'FAIL']
     warns = [r for r in A.results if r[0] == 'WARN']
     cf_block = any(r[0] == 'FAIL' and 'CF_CHALLENGE' in (r[2] or '') for r in A.results)
