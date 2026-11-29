@@ -13,6 +13,16 @@ video_date:
 video_duration:
 video_title:
 video:
+faq-q: What does "still" mean in Basic English?
+faq-a: Still is the word for the on of a go that is on. A go that came in by the in of the keep is under the say of the one that made it, and that say is on the go while the go is on &mdash; the go keeps on under the say of it, and this on of the say is the still of the go. In this book still is 80 of the 850 &mdash; the word that came after out.
+faq-q: How does "still" work with the other words?
+faq-a: With now: the now says the go that came while it came, and the still says the go that is on all the while it is on. With out: the out gives the go the from of it when the go goes from the in of the keep, and the still keeps the go on under the say of it till the out of it comes. With where and when: they keep the from and the to, the before and the after of every go, and the still keeps no place and no time of the go &mdash; it keeps the on of it under the say of the one that made it.
+faq-q: What is the difference between "still" and "out"?
+faq-a: Still is on the go that is on: it says the go keeps on under the say of the one that made it, and no other say is on it while the go is on. Out is the from of the go that goes: when the out comes, the still goes off the go with the say of it, and the go goes from the in of the keep by the out of it. One word is the on of the go while the go is on, and the other is the from of the go that goes &mdash; and no go is under two says of the on of it.
+faq-q: What word comes after "still"?
+faq-a: The next of the 850 is "then" &mdash; 81 of them. Still says the go that keeps on under the say of it; then will say the after of the goes: one go after the other go. Still gave the go the on of the say while the go is on; then will give every go its after &mdash; the go that came, and the go that came after it.
+faq-q: Why is part of the chapter in italics?
+faq-a: Italics are memory. The hero recovers his past one fragment per chapter, told only with the words the book has given him so far &mdash; the fragments form a hidden story under the main one. In this chapter the say of me was still on the go of me when the where took the go of me from the in of the keep, and no say went off the go of me after the out of it &mdash; the keep went far from it, and the one that had the go of me still under the say of him: It was me.
 
 The still says: every go that is on keeps on till the out of it comes. The still is the say of the on of a go: the go came in by the in of the keep, the now said the go while it came, and the go goes on under that say — still — and no other say is on it. The one that made the go keeps the say of it on the go while the go is on: no other one may take the go from the say of him, for the say of him is still on the go, and the go is on under it. The still is no out: the out gives the go the from of it when the go goes from the in of the keep, and the still says the go that is on before the out of it comes.
 
