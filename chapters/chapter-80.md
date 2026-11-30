@@ -4,7 +4,7 @@ word: still
 title: Still
 url: /still/
 type: chapter
-published:
+published: 2026-11-30
 short_date:
 short_duration:
 short_title:
