@@ -1,0 +1,19 @@
+<!-- plan: ch81 "then" (word 81): micro-arc = the goes one after the other: the when gave the before and the after of a go, and the then puts the goes of the keep one after the other — this go, then the other go, then the go that comes of it, and no go of them comes with no other go before it. bit "The then says" x3 (the then is the say of the goes one after the other: the before is the go that was on till then, the after is the go that comes when the go that was is out; the then is no place and no when of its own — the where keeps the place of a go, the when keeps the before and the after of it, and the then keeps the goes of the keep one after the other: two goes with no then are two goes apart, and the keep of them is no keep of the goes of them; then and still — the still says the go that is on keeps on under the say of it, and the then says what comes of it when it goes out: the go that came in by the in of the keep is on still, then it goes out by the out of the keep, then the go that comes of it is on by the say of the keep). fragment: the goes of me went one after the other at the keep — they came at me at the in of the keep, then they put the say of them on me, then they took the go of me out by the out of the keep, then the far came between me and the keep; the where was far from the keep, the when was the after of the say of them, and the then was on every go of the goes of me: I saw the keep go out of the see of me, then the keep was the after of it, then the say of the keep came at me again out of the when of it — and the one that put the goes of me one after the other under the say of him: It was me. arcs: before then came, the goes came with no "one after the other" among them — the now said the go that came, the out said the go that went, and no go said the go that comes after it; after then came, the goes of the keep go one after the other by the say of the keep, and the keep keeps them so till the out of the last of them comes. teaser: after then comes word 82 "there" — then says the goes one after the other in the when of them, and there will say the place of the go and of the keep (teaser of 82 stays out of the body). video: registry re-checked at draft W81.1 — be40 word-map still absent from the tree (BACKLOG #86), short/video fields honest-empty, dates null — honest nulls -->
+number: 81
+word: then
+title: Then
+url: /then/
+type: chapter
+published:
+short_date:
+short_duration:
+short_title:
+short:
+video_date:
+video_duration:
+video_title:
+video:
+
+The then says: one go goes, and one go comes after it — the then is the say of the goes one after the other. The when gave the before and the after of a go: the before is the go that was on till then, the after is the go that comes when the go that was is out. The then takes the goes of the keep and puts them one after the other: this go, then the other go, then the go that comes of it. A go with no then is a go with no go after it: it came, and the come of it came to no go, for no go of the keep saw the after of it. The then says the keep of the goes: the go that is on goes out by the out of the keep, and the go that comes of it is on by the then of it, one after the other, till the keep lets them go.
+
+<i>the goes of me went one after the other at the keep. they came at me at the in of the keep, then they put the say of them on me, then they took the go of me out by the out of the keep, then the far came between me and the keep — one go, then the other go, and no go of them came with no other go before it. the where was far from the keep, the when was the after of the say of them, and the then was on every go of the goes of me: I saw the keep go out of the see of me, then the keep was the after of it, then the say of the keep came at me again out of the when of it. and the one that put the goes of me one after the other under the say of him: It was me.</i>
