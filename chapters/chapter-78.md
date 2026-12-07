@@ -5,11 +5,11 @@ title: Now
 url: /now/
 type: chapter
 published: 2026-11-20
-short_date:
-short_duration: PT1M8S
+short_date: 2026-08-27
+short_duration: PT1M08S
 short_title: How the Word "NOW" Triggers Human Behavior! ⏱️🧠 (The Secret Causal Bridge)
 short: LyaUEhXcfGc
-video_date:
+video_date: 2026-01-30
 video_duration: PT4M32S
 video_title: The 4 Faces of "NOW": Why Simple Words are a Superpower (Basic English)
 video: Kxa5Yf-90W0

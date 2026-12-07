@@ -3,6 +3,7 @@ word: among
 title: Among
 url: /among/
 type: chapter
+published: 2026-11-04
 video_date: 2026-01-23
 video_duration: PT4M01S
 video_title: Among vs. Between: The Secret Rule for Clear English (Basic English)

@@ -5,11 +5,11 @@ title: Here
 url: /here/
 type: chapter
 published: 2026-11-18
-short_date:
+short_date: 2026-08-27
 short_duration: PT1M15S
 short_title: How the Word "HERE" Changes Space and Reality! 📍🗺️ (The Secret Zero-Point of English)
 short: kUOlpN1gtJs
-video_date:
+video_date: 2026-01-30
 video_duration: PT5M40S
 video_title: The Cornerstone of Location: Why the Word "HERE" is Essential (Basic English)
 video: 8M32Y907FXc

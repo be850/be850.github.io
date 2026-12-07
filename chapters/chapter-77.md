@@ -5,11 +5,11 @@ title: Near
 url: /near/
 type: chapter
 published: 2026-11-19
-short_date:
-short_duration: PT1M2S
+short_date: 2026-08-27
+short_duration: PT1M02S
 short_title: Why the Word "NEAR" Is a Total Shape-Shifter! 🚢✨ (Mastering English Grammar)
 short: 6S6IPsAWyyE
-video_date:
+video_date: 2026-01-30
 video_duration: PT4M12S
 video_title: The Shape-Shifter: Why the Word "NEAR" is a Linguistic VIP (Basic English)
 video: pXIhwKMg7NY

@@ -378,7 +378,7 @@ CSS = (f':root{{{_SEPIA_VARS};color-scheme:light}}'
 # Moon/book button: feather icons, stroke=currentColor (adapts to both themes).
 # Which icon shows = the theme a click will SWITCH TO. Covers all states
 # (unset / data-theme=sepia / data-theme=dark / OS-following).
-_THEME_BTN = ('<button id="theme-btn" type="button" aria-label="Switch color theme" title="Бумага / dark theme">'
+_THEME_BTN = ('<button id="theme-btn" type="button" aria-label="Switch color theme" title="Paper / dark theme">'
  '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true">'
  '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
  '<svg class="book" viewBox="0 0 24 24" aria-hidden="true">'
