@@ -12,11 +12,8 @@ name: publish
 # Machine commits carry [skip ci] so a push event never loops the workflow.
 
 on:
-  schedule:
-    - cron: '15,45 * * * *'     # twice hourly (2026-11-12): GitHub chronically
-      # drops scheduled runs (4 in a row on 09/10.11, 10 on 11/12.11) — the
-      # second slot is the retry; the pace gate in publish_next.py makes the
-      # extra runs harmless no-ops. Closes BACKLOG #68.
+  # Twice-hourly schedule removed during TASK-017 sok-engine cutover so GitHub Actions
+  # cron does not collide with sok-engine direct git push deploys.
   workflow_dispatch:
     inputs:
       force:
