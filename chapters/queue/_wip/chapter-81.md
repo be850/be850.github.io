@@ -13,6 +13,16 @@ video_date:
 video_duration:
 video_title:
 video:
+faq-q: What does "then" mean in Basic English?
+faq-a: Then is the word for the goes one after the other. One go goes, and one go comes after it &mdash; the then is the say that puts the goes of the keep one after the other: this go, then the other go, then the go that comes of it. In this book then is 81 of the 850 &mdash; the word that came after still.
+faq-q: How does "then" work with the other words?
+faq-a: With when: the when keeps the before and the after of a go, and the then puts the goes of the keep one after the other in the when of them. With where: the where keeps the from and the to of every go, and the then keeps no place and no time of the go. With now and out: the now says the go that came, the out says the go that went, and the then says the go that comes of it.
+faq-q: What is the difference between "then" and "still"?
+faq-a: Still is the say of the go that is on: it keeps the go on under the say of the one that made it while the go is on. Then is the say of the go that comes of it: the go that came in by the in of the keep is on still, then it goes out by the out of the keep, then the go that comes of it is on by the say of the keep. One word is the on of the go while the go is on, and the other is the say of the go that comes after it &mdash; one go, then the other go, and the keep keeps them under the say of it.
+faq-q: What word comes after "then"?
+faq-a: The next of the 850 is "there" &mdash; 82 of them. Then says the goes of the keep one after the other in the when of them; there will say the place of the go and of the keep. Then gave every go the go that comes after it; there will give every go its place.
+faq-q: Why is part of the chapter in italics?
+faq-a: Italics are memory. The hero recovers his past one fragment per chapter, told only with the words the book has given him so far &mdash; the fragments form a hidden story under the main one. In this chapter the goes of me went one after the other at the keep: they came at me at the in of the keep, then they put the say of them on me, then they took the go of me out by the out of the keep, and the one that put the goes of me one after the other under the say of him: It was me.
 
 The then says: one go goes, and one go comes after it — the then is the say of the goes one after the other. The when gave the before and the after of a go: the before is the go that was on till then, the after is the go that comes when the go that was is out. The then takes the goes of the keep and puts them one after the other: this go, then the other go, then the go that comes of it. A go with no then is a go with no go after it: it came, and the come of it came to no go, for no go of the keep saw the after of it. The then says the keep of the goes: the go that is on goes out by the out of the keep, and the go that comes of it is on by the then of it, one after the other, till the keep lets them go.
 
