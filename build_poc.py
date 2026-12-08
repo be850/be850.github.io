@@ -23,6 +23,17 @@ ADS = CFG.get('adsense') or {}
 ADS_CLIENT = (ADS.get('client') or '').strip()
 ADS_SLOT_A = (ADS.get('slot_a') or '').strip()
 ADS_SLOT_B = (ADS.get('slot_b') or '').strip()
+def _flag(key, env_key, default=False):
+    raw = os.environ.get(env_key)
+    if raw is not None and raw.strip() != '':
+        return raw.strip().lower() in ('1', 'true', 'yes', 'on')
+    return bool(CFG.get(key, default))
+AADS_ENABLED = _flag('aads_enabled', 'AADS_ENABLED', True)
+AADS_UNIT_ID = str(CFG.get('aads_unit_id') or '2464774').strip()
+INFOLINKS_ENABLED = _flag('infolinks_enabled', 'INFOLINKS_ENABLED', False)
+INFOLINKS_PID = int(CFG.get('infolinks_pid') or 3450404)
+INFOLINKS_WSID = int(CFG.get('infolinks_wsid') or 0)
+SPONSORED_WORDS = {str(w).strip().lower() for w in (CFG.get('sponsored_words') or []) if str(w).strip()}
 # BL#52 (08.11): the adsbygoogle/gtag <script async src> tags are GONE from
 # <head> — both srcs are injected on idle by _THIRD_PARTY_LOADER instead.
 # The queue patterns (window.adsbygoogle.push, dataLayer+gtag config) already
@@ -298,46 +309,42 @@ print('== ALL PASS ==\n')
 # top glow instead of a flat void. Fixes the gloomy cold-monochrome feel
 # (old: blue-gray everything, one accent, flat canvas). Same dual-branch
 # pattern for the glow/card extras (_DARK_EXTRAS) — no drift, ever.
-_DARK_VARS = ('--bg:#1a1622;--text:#ded7cd;--head:#f3ede3;--accent:#e8a54b;'
-              '--muted:#a0948a;--card:#241e2e;--border:#3a3244;--todo:#8d8172;'
-              '--acc2:#d97fb0')
-_DARK_GLOW = ('background-image:radial-gradient(760px 260px at 22% -70px,'
-              'rgba(232,165,75,.11),transparent 72%),' 
-              'radial-gradient(560px 220px at 96% -50px,'
-              'rgba(217,127,176,.08),transparent 72%)')
-_SEPIA_VARS = ('--bg:#f4ecd8;--text:#4b3d28;--head:#3b2f1e;--accent:#945322;'
-               '--muted:#6f6244;--card:#ede1c6;--border:#dccfae;--todo:#786a42')
-# A11y tuning 08.11 (BL#52, PageSpeed contrast): ONLY the failing pairs moved,
-# hue kept — accent #a05a2c->#945322 (4.05->4.60 on card), muted #8a7a5f->#6f6244
-# (3.22->4.62 on card), todo #a2916f->#786a42 (2.62->4.53 on bg); dark todo
-# #6b6157->#8d8172 (2.94->4.67). bg/card/text/head/acc2 untouched — the
-# approved look stands, WCAG 4.5:1 now passes everywhere text renders.
-# «Бумага» (2026-11-06: kraser «сделай её тоже», 14:02Z; в 14:16Z — «может
-# только 2 оставить, эту белую не надо»): кремовая бумага как в читалках,
-# коричневые чернила, тёплый сиена-акцент. Сначала — третья тема по кнопке,
-# теперь единственная светлая и ДЕФОЛТ сайта: белая light удалена совсем.
-# Палитру не меняли — та, что kraser одобрил на превью 3 тем.
+_DARK_VARS = ('--bg-base:#0B1220;--bg-surface:#131D31;--bg-elevated:#1A2640;'
+              '--text-main:#F1F5F9;--text-muted:#94A3B8;--border:#253552;--accent:#60A5FA;'
+              '--accent-2:#38BDF8;--badge-bg:rgba(96,165,250,.15);'
+              '--bg:var(--bg-base);--text:#F1F5F9;--head:#F8FAFC;--muted:var(--text-muted);'
+              '--card:var(--bg-surface);--todo:#64748B;--acc2:var(--accent-2)')
+_DARK_GLOW = ('background-image:radial-gradient(820px 280px at 18% -70px,'
+              'rgba(96,165,250,.12),transparent 72%),'
+              'radial-gradient(620px 240px at 92% -50px,'
+              'rgba(56,189,248,.09),transparent 72%)')
+_SEPIA_VARS = ('--bg-base:#f4ecd8;--bg-surface:#ede1c6;--bg-elevated:#e6d7b6;'
+               '--text-main:#4b3d28;--text-muted:#6f6244;--border:#dccfae;--accent:#945322;'
+               '--accent-2:#7a4218;--badge-bg:rgba(148,83,34,.12);'
+               '--bg:#f4ecd8;--text:#4b3d28;--head:#3b2f1e;--muted:#6f6244;--card:#ede1c6;--todo:#786a42;--acc2:#7a4218')
 _DARK_EXTRAS = (
- f'@media(prefers-color-scheme:dark){{:root:not([data-theme=sepia]) body{{{_DARK_GLOW}}}'
- f':root:not([data-theme=sepia]) .card{{border-left-color:var(--acc2)}}}}'
- f':root[data-theme=dark] body{{{_DARK_GLOW}}}'
- ':root[data-theme=dark] .card{border-left-color:var(--acc2)}')
-CSS = (f':root{{{_SEPIA_VARS};color-scheme:light}}'
- f'@media(prefers-color-scheme:dark){{:root:not([data-theme=sepia]){{{_DARK_VARS};color-scheme:dark}}}}'
+ f':root:not([data-theme=sepia]) body{{{_DARK_GLOW}}}'
+ ':root:not([data-theme=sepia]) .card{border-left-color:var(--accent)}'
+ ':root[data-theme=dark] body{' + _DARK_GLOW + '}'
+ ':root[data-theme=dark] .card{border-left-color:var(--accent)}')
+CSS = (f':root{{{_DARK_VARS};color-scheme:dark}}'
+ f':root[data-theme=sepia]{{{_SEPIA_VARS};color-scheme:light}}'
  f':root[data-theme=dark]{{{_DARK_VARS};color-scheme:dark}}'
+ '*{box-sizing:border-box}'
  'body{margin:0;font:17px/1.7 Georgia,serif;color:var(--text);background:var(--bg)}'
  + _DARK_EXTRAS +
- 'main{max-width:680px;margin:0 auto;padding:24px 20px 64px}'
+ 'main{max-width:780px;margin:0 auto;padding:24px 20px 64px}'
  'a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}'
  'article a,.faq a,footer a{text-decoration:underline dotted;text-underline-offset:4px}'
  '.crumbs{display:flex;align-items:center;justify-content:space-between;gap:12px;'
- 'font:14px/1.4 Arial,sans-serif;color:var(--muted);margin-bottom:20px}'
+ 'font:14px/1.4 Arial,sans-serif;color:var(--muted);margin-bottom:20px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 14px}'
  'h1{font:700 30px/1.25 Arial,sans-serif;margin:0 0 6px;color:var(--head)}'
  'h2{font:700 21px/1.3 Arial,sans-serif;margin:34px 0 10px;color:var(--head)}'
  '.story{font-size:19px;line-height:2.0;white-space:pre-wrap}'
  '.story p{margin:0.9em 0;white-space:normal}'
- '.card{background:var(--card);border-left:4px solid var(--accent);padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0}'
+ '.card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);padding:14px 18px;border-radius:10px;margin:20px 0}'
  '.card strong{font-family:Arial,sans-serif}'
+ '.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(96,165,250,.32);border-radius:999px;padding:3px 10px;font:700 12px/1.4 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}'
  '.progress{font:700 13px/1.4 Arial,sans-serif;letter-spacing:1px;color:var(--accent);text-transform:uppercase}'
  'table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}'
  'th,td{border:1px solid var(--border);padding:8px 10px;text-align:left}'
@@ -345,9 +352,23 @@ CSS = (f':root{{{_SEPIA_VARS};color-scheme:light}}'
  '.faq-item{border-top:1px solid var(--border);padding:12px 0}'
  '.faq-item h3{font:700 17px/1.4 Arial,sans-serif;margin:0 0 6px;color:var(--head)}.faq-item p{margin:0}'
  'footer{margin-top:48px;border-top:1px solid var(--border);padding-top:18px;font:14px/1.6 Arial,sans-serif;color:var(--muted)}'
- '.dir{font:15px/2 Arial,sans-serif;columns:3;column-gap:24px}'
- '.dir a{color:var(--text)}.dir .todo{color:var(--todo)}'
- '.dir a.done{font-weight:700;color:var(--accent)}'
+ '.ad-slot{margin:24px 0}'
+ '.word-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 14px;font:14px/1.4 Arial,sans-serif}'
+ '#word-q{flex:1 1 240px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--text);font:15px/1.4 Arial,sans-serif}'
+ '#word-q:focus{outline:2px solid var(--accent);border-color:var(--accent)}'
+ '.word-filters{display:flex;gap:6px;flex-wrap:wrap}'
+ '.wf{padding:7px 12px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font:600 13px/1.2 Arial,sans-serif}'
+ '.wf.active,.wf:hover{background:var(--badge-bg);color:var(--accent);border-color:var(--accent)}'
+ '.word-count{color:var(--muted);font-size:13px}'
+ '.word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;margin-top:8px;font:14px/1.3 Arial,sans-serif}'
+ '.word-chip{display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);text-decoration:none !important;min-width:0}'
+ '.word-chip .wn{font-size:11px;color:var(--muted);flex:none}'
+ '.word-chip .ww{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'
+ '.word-chip.done{border-color:rgba(96,165,250,.45);color:var(--head);font-weight:700}'
+ '.word-chip.done:hover{border-color:var(--accent);background:var(--badge-bg)}'
+ '.word-chip.todo{color:var(--todo);opacity:.78}'
+ '.dir a{color:var(--accent)}.dir .todo{color:var(--todo)}'
+ '.dir a.done{font-weight:700;color:var(--head)}'
  'article ul{margin:14px 0;padding-left:24px}article li{margin:5px 0}'
  '.short-toggle{margin:14px 0 0}'
  '.short-toggle summary{font:600 14px/1.4 Arial,sans-serif;color:var(--accent);cursor:pointer}'
@@ -364,31 +385,21 @@ CSS = (f':root{{{_SEPIA_VARS};color-scheme:light}}'
  '#video-course .pl-meta{color:var(--muted)}'
  '#theme-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;'
  'width:30px;height:30px;padding:0;border:1px solid var(--border);border-radius:50%;'
- 'background:var(--card);color:var(--muted);cursor:pointer}'
+ 'background:var(--bg);color:var(--muted);cursor:pointer}'
  '#theme-btn:hover{color:var(--accent);border-color:var(--accent)}'
  '#theme-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;'
  'stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
- '#theme-btn .book{display:none}'
- '[data-theme=dark] #theme-btn .moon{display:none}'
- '[data-theme=dark] #theme-btn .book{display:inline}'
- '@media(prefers-color-scheme:dark){:root:not([data-theme=sepia]) #theme-btn .moon{display:none}'
- ':root:not([data-theme=sepia]) #theme-btn .book{display:inline}}')
-# Icon = the theme a click will SWITCH TO: «Бумага» (default) -> moon (dark),
-# dark -> book (Бумага). OS-dark unset counts as dark (book shows).
-# Moon/book button: feather icons, stroke=currentColor (adapts to both themes).
-# Which icon shows = the theme a click will SWITCH TO. Covers all states
-# (unset / data-theme=sepia / data-theme=dark / OS-following).
-_THEME_BTN = ('<button id="theme-btn" type="button" aria-label="Switch color theme" title="Paper / dark theme">'
+ '#theme-btn .moon{display:none}#theme-btn .book{display:inline}'
+ '[data-theme=sepia] #theme-btn .moon{display:inline}[data-theme=sepia] #theme-btn .book{display:none}')
+_THEME_BTN = ('<button id="theme-btn" type="button" aria-label="Switch color theme" title="Dark / paper theme">'
  '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true">'
  '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
  '<svg class="book" viewBox="0 0 24 24" aria-hidden="true">'
  '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>'
  '<path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></button>')
-# Runs before first paint: a saved preference must win over the OS setting,
-# otherwise dark-mode readers get a white flash on every navigation.
-_THEME_HEAD_JS = ('<script>try{var t=localStorage.getItem("b850-theme");'
+_THEME_HEAD_JS = ('<script>try{var t=localStorage.getItem("b850-theme")||"dark";'
  'if(t==="dark"||t==="sepia")document.documentElement.setAttribute("data-theme",t);'
- 'var mc={dark:"#1a1622",sepia:"#f4ecd8"}[t];'
+ 'var mc={dark:"#0B1220",sepia:"#f4ecd8"}[t];'
  'if(mc){var m=document.querySelector("meta[name=theme-color]");if(m)m.setAttribute("content",mc)}}catch(e){}</script>')
 # YouTube facade loader (BL#52): one delegated click/keydown handler for ALL
 # .yt-facade divs — swaps the poster for a real nocookie iframe on demand.
@@ -406,9 +417,8 @@ _YT_JS = ('<script>(function(){'
  'var f=e.target&&e.target.closest?e.target.closest(".yt-facade"):null;'
  'if(f){e.preventDefault();arm(f);}});})();</script>')
 _THEME_JS = ('<script>(function(){var b=document.getElementById("theme-btn");if(!b)return;'
- 'var ord=["sepia","dark"],mc={dark:"#1a1622",sepia:"#f4ecd8"};'
- 'function eff(){var t=document.documentElement.getAttribute("data-theme");'
- 'return t?t:(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"sepia")}'
+ 'var ord=["dark","sepia"],mc={dark:"#0B1220",sepia:"#f4ecd8"};'
+ 'function eff(){var t=document.documentElement.getAttribute("data-theme");return t||"dark";}'
  'function set(t){document.documentElement.setAttribute("data-theme",t);'
  'var m=document.querySelector("meta[name=theme-color]");if(m)m.setAttribute("content",mc[t]);'
  'try{localStorage.setItem("b850-theme",t)}catch(e){}}'
@@ -449,11 +459,46 @@ def dir_html():
     for i, w in enumerate(WORDS, 1):
         if w in seen: continue
         seen.add(w)
+        cat_lbl = html.escape(CATS[i-1].replace('_', ' '), quote=True)
+        esc_w = html.escape(w, quote=True)
         if i in published:
-            out.append(f'<a class="done" href="{chap_path(i)}">{i}. {w}</a>')
+            out.append(
+                f'<a class="done word-chip" data-num="{i}" data-word="{esc_w}" data-status="published" '
+                f'title="Chapter {i}: {esc_w} ({cat_lbl})" href="{chap_path(i)}">'
+                f'<span class="wn">#{i}</span><span class="ww">{w}</span></a>'
+            )
         else:
-            out.append(f'<span class="todo">{i}. {w}</span>')
-    return '<div class="dir">' + '<br>'.join(out) + '</div>'
+            out.append(
+                f'<span class="todo word-chip" data-num="{i}" data-word="{esc_w}" data-status="upcoming" '
+                f'title="Word {i}: {esc_w} ({cat_lbl}) — upcoming">'
+                f'<span class="wn">#{i}</span><span class="ww">{w}</span></span>'
+            )
+    return '<div class="dir word-grid">' + '\n'.join(out) + '</div>'
+
+_WORDS_SEARCH_JS = """<script>(function(){
+var q=document.getElementById('word-q'),btns=document.querySelectorAll('.wf'),
+chips=document.querySelectorAll('.word-chip'),cnt=document.getElementById('word-count'),
+empty=document.getElementById('word-empty'),mode='all';
+function apply(){
+  var needle=(q?q.value:'').trim().toLowerCase(),shown=0;
+  chips.forEach(function(el){
+    var w=(el.getAttribute('data-word')||'').toLowerCase(),
+        n=(el.getAttribute('data-num')||''),
+        st=(el.getAttribute('data-status')||'');
+    var ok=(mode==='all'||st===mode)&&(!needle||w.indexOf(needle)!==-1||n===needle);
+    el.style.display=ok?'':'none';
+    if(ok)shown++;
+  });
+  if(cnt)cnt.textContent=shown+' of '+chips.length+' words';
+  if(empty)empty.hidden=shown>0;
+}
+if(q)q.addEventListener('input',apply);
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('active');});
+  b.classList.add('active');mode=b.getAttribute('data-filter')||'all';apply();
+});});
+apply();
+})();</script>"""
 
 # The channel's playlists = the book's five volumes 1:1 (both follow Ogden's
 # categories). Linking them from the hub (2026-11-01, per kraser's 'прикрутить
@@ -476,7 +521,35 @@ def playlist_html():
             'a full lesson and a 60-second short on YouTube:<br><span class="pl">'
             + '<br>'.join(rows) + '</span></div>')
 
-def page(title, desc, canonical, crumbs, jsonld, content, extra=''):
+def aads_slot(show_ads=True):
+    if not (show_ads and AADS_ENABLED):
+        return ''
+    uid = html.escape(AADS_UNIT_ID, quote=True)
+    return (
+        '\n<aside class="ad-slot ad-aads" aria-label="Sponsored placement">\n'
+        '<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">\n'
+        f'  <iframe data-aa="{uid}" src="//acceptable.a-ads.com/{uid}/?size=Adaptive"\n'
+        '          style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>\n'
+        '</div>\n'
+        '</aside>'
+    )
+
+
+def infolinks_block(show_ads=True):
+    if not (show_ads and INFOLINKS_ENABLED):
+        return ''
+    return (
+        '\n<script type="text/javascript">\n'
+        f'var infolinks_pid = {INFOLINKS_PID};\n'
+        f'var infolinks_wsid = {INFOLINKS_WSID};\n'
+        '</script>\n'
+        '<script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>'
+    )
+
+
+def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=True):
+    aads_html = aads_slot(show_ads=show_ads)
+    il_html = infolinks_block(show_ads=show_ads)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -496,29 +569,28 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra=''):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{DOMAIN}/og.png">
 <link rel="alternate" type="application/rss+xml" title="Book850" href="{DOMAIN}/rss.xml">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4ecd8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1a1622" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B1220">
 {_THEME_HEAD_JS}
 <link rel="preconnect" href="https://i.ytimg.com">
-{ADS_HEAD}
-{_THIRD_PARTY_LOADER}
+{ADS_HEAD if show_ads else ''}
+{_THIRD_PARTY_LOADER if show_ads else ''}
 <style>{CSS}{_CK_CSS}</style>
 {jsonld}
 </head>
 <body>
 <main>
 <nav class="crumbs"><span>{crumbs}</span>{_THEME_BTN}</nav>
-{content}
+{content}{aads_html}
 <footer>
 <p>Book850 &mdash; a novel that teaches itself English, one word per chapter, 850 words total.</p>
-<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
+<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
 </footer>
 </main>
 {_CK_HTML}
 {extra}
 {_THEME_JS}
-{_YT_JS}
+{_YT_JS}{il_html}
 </body>
 </html>'''
 
@@ -610,7 +682,17 @@ ch0_content = f'''
 <h1>{m0['title']}</h1>
 {md_html(linkify_story(m0['body'], 999))}
 {playlist_html()}
+<div class="word-controls">
+  <input id="word-q" type="search" placeholder="Search 850 Basic English words (e.g. light, open, time)..." aria-label="Search 850 words" autocomplete="off">
+  <div class="word-filters" role="group" aria-label="Filter words">
+    <button type="button" class="wf active" data-filter="all">All (850)</button>
+    <button type="button" class="wf" data-filter="published">Published</button>
+    <button type="button" class="wf" data-filter="upcoming">Upcoming</button>
+  </div>
+  <span id="word-count" class="word-count"></span>
+</div>
 <div id="directory">{dir_html()}</div>
+<p id="word-empty" class="note" hidden>No matching word found in Ogden&rsquo;s 850 Basic English list.</p>
 </article>'''
 ch0_ld = ld({"@context":"https://schema.org","@type":"Book","name":"Book850",
  "description":"A novel that teaches itself English: chapter N introduces word N of Ogden's Basic English 850 and uses only words 1..N.",
@@ -628,7 +710,7 @@ open(os.path.join(SITE,'words','index.html'),'w',encoding='utf-8').write(
     page('Book850 — The Book That Teaches Itself',
          'A novel that teaches English with Ogden\'s 850 words. Chapter N introduces word N. Start with one word.',
          f'{DOMAIN}/words/', '<a href="/">Book850</a> &rsaquo; Words',
-         ch0_ld, ch0_content))
+         ch0_ld, ch0_content, extra=_WORDS_SEARCH_JS))
 print('wrote words/')
 
 # ---------- expanded / volume II (videos beyond the 850 canonical words) ----------
@@ -780,8 +862,13 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
         prev_next += (f'<p style="font:15px/1.6 Arial,sans-serif;color:var(--muted)">'
                       f'Chapter {num+1} &mdash; word {num+1} of 850 &mdash; comes next.</p>')
     video_block = video_block_for(w, m)
-    ad_a = ad_unit(ADS_SLOT_A) or '<!-- AD SLOT A: reserved (config.json -> adsense.client) -->'
-    ad_b = ad_unit(ADS_SLOT_B) or '<!-- AD SLOT B: reserved (config.json -> adsense.client) -->'
+    is_sponsored = bool(
+        (m.get('sponsor') or '').strip()
+        or (m.get('sponsored') or '').strip().lower() in ('1', 'true', 'yes')
+        or str(w).strip().lower() in SPONSORED_WORDS
+    )
+    ad_a = (ad_unit(ADS_SLOT_A) or '<!-- AD SLOT A: reserved (config.json -> adsense.client) -->') if not is_sponsored else ''
+    ad_b = (ad_unit(ADS_SLOT_B) or '<!-- AD SLOT B: reserved (config.json -> adsense.client) -->') if not is_sponsored else ''
     content = f'''
 <article>
 <div class="progress">Chapter {num} &middot; Word {num} of 850 &middot; {cat}</div>
@@ -809,7 +896,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
         page(f'{w} — Chapter {num} of 850 | Book850',
              f'Chapter {num} of Book850 introduces the word "{w}" — word {num} of Ogden\'s Basic English 850. The story uses only words 1–{num}.',
              f'{DOMAIN}{chap_path(num)}', f'<a href="/words/">Book850</a> &rsaquo; Chapter {num}',
-             jsonld, content))
+             jsonld, content, show_ads=(not is_sponsored)))
     print(f'wrote {chap_path(num)} ({w})')
 
 # ---------- root cover ----------
@@ -910,7 +997,7 @@ open(os.path.join(SITE, '404.html'), 'w', encoding='utf-8').write(
 <p>Book850 grows one word at a time. The page you asked for may belong to a
 chapter that is not published yet &mdash; or to a word that has not learned to speak.</p>
 <p><a href="/">Go to the cover</a> &middot; <a href="/words/">Open the word directory</a></p>
-</article>'''))
+</article>''', show_ads=False))
 print('wrote 404.html')
 
 chap_nums = sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter')

@@ -7,6 +7,12 @@
     "slot_a": "",
     "slot_b": ""
   },
+  "aads_enabled": true,
+  "aads_unit_id": "2464774",
+  "infolinks_enabled": true,
+  "infolinks_pid": 3450404,
+  "infolinks_wsid": 0,
+  "sponsored_words": [],
   "gtm_id": "",
   "ga4_id": "G-TJ0Y7GCCC3"
 }
