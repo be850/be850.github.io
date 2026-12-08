@@ -7,12 +7,12 @@ type: chapter
 published: 2026-11-24
 short_date:
 short_duration:
-short_title:
-short:
+short_title: Why "OUT" Doesn't Just Mean Leaving a Room! ⚡📦 (The Hidden Meaning of Outages)
+short: AK5o5PtPqig
 video_date:
-video_duration:
-video_title:
-video:
+video_duration: PT4M48S
+video_title: The Launchpad Word: 26+ Secret Powers of the Word "OUT" (Basic English)
+video: BEIWyiabj3c
 faq-q: What does "out" mean in Basic English?
 faq-a: Out is the word for the from of a go that goes from the in of a keep. A go that is in the keep is under the in of it; when the go goes from the keep, it goes by the out of it, and the out of the keep is the from of that go. In this book out is 79 of the 850 &mdash; the word that came after now.
 faq-q: How does "out" work with the other words?

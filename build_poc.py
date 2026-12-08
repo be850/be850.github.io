@@ -233,7 +233,7 @@ for f in sorted(os.listdir(os.path.join(BASE, 'chapters'))):
 # design — the site is 1 day old, nothing indexed yet, zero redirect debt.
 # NB: 'about' and 'page' are REAL Ogden words -> they will become chapter
 # slugs some day, so they must stay OUTSIDE the reserved list.
-RESERVED_SLUGS = {'words', 'chapter', 'assets', 'static', 'feed', 'search',
+RESERVED_SLUGS = {'words', 'expanded', 'chapter', 'assets', 'static', 'feed', 'search',
                   'contact', 'privacy', 'terms', 'tag', 'author', 'admin',
                   'api', 'blog', 'post', 'login', 'signup'}
 
@@ -512,7 +512,7 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra=''):
 {content}
 <footer>
 <p>Book850 &mdash; a novel that teaches itself English, one word per chapter, 850 words total.</p>
-<p><a href="/words/">Start here</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
+<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
 </footer>
 </main>
 {_CK_HTML}
@@ -630,6 +630,62 @@ open(os.path.join(SITE,'words','index.html'),'w',encoding='utf-8').write(
          f'{DOMAIN}/words/', '<a href="/">Book850</a> &rsaquo; Words',
          ch0_ld, ch0_content))
 print('wrote words/')
+
+# ---------- expanded / volume II (videos beyond the 850 canonical words) ----------
+_exp_path = os.path.join(BASE, 'expanded_catalog.json')
+_exp_data = json.load(open(_exp_path, encoding='utf-8')) if os.path.isfile(_exp_path) else {'items': [], 'videos': [], 'shorts': []}
+_exp_videos = _exp_data.get('videos') or []
+_exp_shorts = _exp_data.get('shorts') or []
+_exp_all = _exp_data.get('items') or (_exp_videos + _exp_shorts)
+
+_exp_vid_cards = '\n'.join(
+    f'<div class="card"><h3>{html.escape(v["title"])}</h3>'
+    f'<div class="video" style="margin:12px 0;aspect-ratio:16/9;width:100%">{iframe_html(v["video_id"], v["title"])}</div>'
+    f'<p class="note"><a href="{html.escape(v["url"], quote=True)}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>'
+    for v in _exp_videos[:24]
+) or '<p>Full Volume II episodes sync automatically from @BasicEnglish40.</p>'
+
+_exp_short_rows = '\n'.join(
+    f'<li><a href="{html.escape(it["url"], quote=True)}" target="_blank" rel="noopener">{html.escape(it["title"])}</a> '
+    f'<span style="color:var(--muted);font-size:13px">({html.escape(it.get("kind") or "video")})</span></li>'
+    for it in _exp_all
+)
+_exp_content = f'''
+<article>
+<div class="progress">Volume II &middot; Expanded Catalog &middot; {len(_exp_all)} @BasicEnglish40 lessons</div>
+<h1>Book850 Expanded &mdash; Volume II</h1>
+<p>Beyond the canonical 850 Ogden core words (<a href="/words/">the core 850-word spiral &amp; sponsorship grid</a>), @BasicEnglish40 publishes extended lessons on compound derivations, prefixes like <em>over-</em>, and everyday English contrasts.</p>
+<div class="card"><strong>Canonical 850 spiral intact:</strong> Every single word from #1 to #850 remains untouched at <a href="/words/">/words/</a>. This Volume II catalog tracks additional YouTube lessons automatically without altering chapter word counts.</div>
+<h2>Volume II Full Lessons ({len(_exp_videos)})</h2>
+{_exp_vid_cards}
+<h2>Full Volume II Index ({len(_exp_all)} items)</h2>
+<p><input id="vol2-q" type="search" placeholder="Filter Volume II lessons..." aria-label="Filter Volume II lessons" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--text);font:15px Arial,sans-serif"></p>
+<ul id="vol2-list">{_exp_short_rows}</ul>
+<p><a href="/words/">&larr; Back to the 850-word directory</a></p>
+</article>
+<script>(function(){{var i=document.getElementById("vol2-q"),l=document.getElementById("vol2-list");if(!i||!l)return;i.addEventListener("input",function(){{var q=i.value.trim().toLowerCase(),ls=l.getElementsByTagName("li");for(var k=0;k<ls.length;k++){{ls[k].style.display=ls[k].textContent.toLowerCase().indexOf(q)!==-1?"":"none";}}}});}})();</script>'''
+
+_exp_ld = (
+    ld({"@context":"https://schema.org","@type":"CollectionPage","name":"Book850 Expanded — Volume II",
+        "description":f"{len(_exp_all)} @BasicEnglish40 lessons beyond Ogden's 850 core words.",
+        "url":f"{DOMAIN}/expanded/","inLanguage":"en","image":f"{DOMAIN}/og.png",
+        "publisher":{"@type":"Person","name":AUTHOR}})
+    + ld({"@context":"https://schema.org","@type":"BreadcrumbList",
+          "itemListElement":[
+              {"@type":"ListItem","position":1,"name":"Book850","item":f"{DOMAIN}/"},
+              {"@type":"ListItem","position":2,"name":"Words","item":f"{DOMAIN}/words/"},
+              {"@type":"ListItem","position":3,"name":"Expanded (Volume II)","item":f"{DOMAIN}/expanded/"}]})
+    + ld({"@context":"https://schema.org","@type":"ItemList","name":"Book850 Volume II lessons",
+          "numberOfItems":len(_exp_all[:50]),
+          "itemListElement":[{"@type":"ListItem","position":idx+1,"name":it["title"],"url":it["url"]} for idx, it in enumerate(_exp_all[:50])]})
+)
+os.makedirs(os.path.join(SITE,'expanded'), exist_ok=True)
+open(os.path.join(SITE,'expanded','index.html'),'w',encoding='utf-8').write(
+    page('Book850 Expanded — Volume II Beyond the 850 Words',
+         f'Volume II catalog of {len(_exp_all)} @BasicEnglish40 lessons covering compounds, prefixes, and contrasts beyond the 850 core words.',
+         f'{DOMAIN}/expanded/', '<a href="/">Book850</a> &rsaquo; <a href="/words/">Words</a> &rsaquo; Volume II',
+         _exp_ld, _exp_content))
+print(f'wrote expanded/ ({len(_exp_all)} items)')
 
 # ---------- chapters 1..N ----------
 # FAQ now lives in each chapter's frontmatter (faq-q/faq-a lines);
@@ -795,7 +851,7 @@ cover = page('Book850 — The Book That Teaches Itself',
 <p style="font-size:19px">A novel that teaches you English as you read it:
 chapter N gives you word N and uses only the words you already know.
 By the last page you own all 850 words of Basic English &mdash; and the hero remembers who he is.</p>
-<p><a href="{chap_path(0)}" style="font:700 18px Arial">Open Chapter 0 &rarr;</a> &nbsp; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">or jump straight into Chapter 1: Come</a></p>
+<p><a href="{chap_path(0)}" style="font:700 18px Arial">Open Chapter 0 &rarr;</a> &nbsp; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">or jump straight into Chapter 1: Come</a> &nbsp; <a href="/expanded/">Volume II ({len(_exp_all)} extra lessons)</a></p>
 <div class="video" style="margin:16px 0 8px;aspect-ratio:16/9;width:100%">{real_iframe(TITLE_VIDEO['video'], 'Book850 — the method in 850 words')}</div>
 <details class="short-toggle"><summary>In a hurry? Watch the quick version &mdash; {html.escape(TITLE_SHORT['short_title'])}</summary><div class="video-short vertical">{iframe_html(TITLE_SHORT['short'], 'Book850 — quick intro')}</div></details>
 <h2>The idea, in six minutes</h2>
@@ -870,7 +926,7 @@ def _pub_iso(n):
     except ValueError:
         return TODAY
 _last_pub = max((_pub_iso(n) for n in chap_nums), default=TODAY)
-urls = [(f'{DOMAIN}/', 'daily', _last_pub), (f'{DOMAIN}/words/', 'weekly', _last_pub)] + \
+urls = [(f'{DOMAIN}/', 'daily', _last_pub), (f'{DOMAIN}/words/', 'weekly', _last_pub), (f'{DOMAIN}/expanded/', 'weekly', TODAY)] + \
        [(f'{DOMAIN}{chap_path(n)}', 'weekly', _pub_iso(n)) for n in chap_nums]
 open(os.path.join(SITE,'sitemap.xml'),'w',encoding='utf-8').write(
  '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -928,6 +984,7 @@ Language: English. Maintainer: KraSer (Latvia).
 
 - [Cover — the story so far]({DOMAIN}/): all published chapters in reading order, plus the method video.
 - [Word index]({DOMAIN}/words/): every published chapter mapped to the Ogden word it teaches.
+- [Expanded Volume II]({DOMAIN}/expanded/): @BasicEnglish40 compound & prefix lessons beyond the 850 core words.
 - [Sitemap]({DOMAIN}/sitemap.xml): machine-readable list of every URL on the site.
 - [RSS feed]({DOMAIN}/rss.xml): fires whenever a new chapter drips out.
 

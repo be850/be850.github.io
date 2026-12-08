@@ -6,12 +6,12 @@ type: chapter
 published: 2026-12-07
 short_date: 
 short_duration: 
-short_title: 
-short: 
+short_title: Why the Word "THEN" Has 3 Completely Different Meanings! ⏳🔗 (Mastering English Logic)
+short: iZxV4keT8oA
 video_date: 
-video_duration: 
-video_title: 
-video: 
+video_duration: PT5M26S
+video_title: The Time Traveler Word: Mastering "THEN" in 3 Simple Steps (Basic English)
+video: CK_8x8ughoA
 faq-q: What does "then" mean in Basic English?
 faq-a: Then is the word for the goes one after the other. One go goes, and one go comes after it &mdash; the then is the say that puts the goes of the keep one after the other: this go, then the other go, then the go that comes of it. In this book then is 81 of the 850 &mdash; the word that came after still.
 faq-q: How does "then" work with the other words?

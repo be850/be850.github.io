@@ -7,12 +7,12 @@ type: chapter
 published: 2026-11-30
 short_date:
 short_duration:
-short_title:
-short:
+short_title: How the Word "STILL" Manipulates Time in English! ⏳🌉 (The Timeline Bridge)
+short: _KUqwp0R_-k
 video_date:
-video_duration:
-video_title:
-video:
+video_duration: PT4M4S
+video_title: The Master of Continuity: 2 Secret Roles of the Word "STILL" (Basic English)
+video: b4Jz9i9RzM0
 faq-q: What does "still" mean in Basic English?
 faq-a: Still is the word for the on of a go that is on. A go that came in by the in of the keep is under the say of the one that made it, and that say is on the go while the go is on &mdash; the go keeps on under the say of it, and this on of the say is the still of the go. In this book still is 80 of the 850 &mdash; the word that came after out.
 faq-q: How does "still" work with the other words?
