@@ -584,7 +584,7 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=Tru
 {content}{aads_html}
 <footer>
 <p>Book850 &mdash; a novel that teaches itself English, one word per chapter, 850 words total.</p>
-<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
+<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
 </footer>
 </main>
 {_CK_HTML}
@@ -631,6 +631,12 @@ def real_iframe(vid, title):
             f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; '
             f'picture-in-picture; web-share" allowfullscreen></iframe>')
 
+_pl_path = os.path.join(BASE, 'playlists_map.json')
+_pl_data = json.load(open(_pl_path, encoding='utf-8')) if os.path.isfile(_pl_path) else {'playlists': [], 'by_video': {}}
+_pl_list = _pl_data.get('playlists') or []
+_pl_by_vid = _pl_data.get('by_video') or {}
+
+
 def video_block_for(w, m):
     """Dual video (2026-11-01, per kraser's 'дуально и шортс и полное'):
     full lesson 16:9 as the primary embed + the quick lesson in a collapsed
@@ -660,6 +666,18 @@ def video_block_for(w, m):
         out += (f'<div class="{vcls}">' + real_iframe(sid, f'{w} — quick lesson') + '</div>'
                 f'<p class="note" style="font:14px/1.5 Arial,sans-serif;color:var(--muted)">'
                 f'The quick version: <strong>{w}</strong> in about a minute.</p>')
+    pl_hits = (_pl_by_vid.get(vid) if vid else None) or (_pl_by_vid.get(sid) if sid else None) or []
+    if pl_hits:
+        p0 = pl_hits[0]
+        pl_title = html.escape(str(p0.get('title') or 'Basic English Playlist'), quote=True)
+        pl_watch = html.escape(str(p0.get('watch_in_playlist_url') or p0.get('url') or ''), quote=True)
+        pl_series = html.escape(str(p0.get('url') or pl_watch), quote=True)
+        if pl_watch:
+            out += (
+                '<p class="note playlist-pill" style="font:14px/1.5 Arial,sans-serif;color:var(--muted)">'
+                f'<strong>Watch in Playlist:</strong> <a href="{pl_watch}" target="_blank" rel="noopener">{pl_title}</a>'
+                f' &middot; <a href="{pl_series}" target="_blank" rel="noopener">Full series &rarr;</a></p>'
+            )
     # No video data -> no slot at all (rule: "данных нет — слоты пустые,
     # невидимый слот, БЕЗ фейков"). A literal placeholder comment here leaks
     # "VIDEO SLOT" into the page source and fails watchdog audit check #10
@@ -720,16 +738,36 @@ _exp_videos = _exp_data.get('videos') or []
 _exp_shorts = _exp_data.get('shorts') or []
 _exp_all = _exp_data.get('items') or (_exp_videos + _exp_shorts)
 
+_exp_pl_items = _exp_data.get('playlists') or _pl_list
+_exp_pl_rows = ' &middot; '.join(
+    f'<a href="{html.escape(pl["url"], quote=True)}" target="_blank" rel="noopener">'
+    f'{html.escape(pl["title"])} ({int(pl.get("item_count") or 0)})</a>'
+    for pl in _exp_pl_items if pl.get('title') and pl.get('url')
+)
+_exp_playlists_card = (
+    f'<div class="card playlist-card"><strong>Watch in Playlist ({len(_exp_pl_items)} @BasicEnglish40 series):</strong> '
+    f'{_exp_pl_rows}</div>'
+) if _exp_pl_rows else ''
+
+def _exp_pl_suffix(item):
+    pls = item.get('playlists') or _pl_by_vid.get(item.get('video_id') or '') or []
+    if not pls:
+        return ''
+    p0 = pls[0]
+    wu = html.escape(p0.get('watch_in_playlist_url') or p0.get('url') or '', quote=True)
+    pt = html.escape(p0.get('title') or 'Playlist', quote=True)
+    return f' &middot; Watch in Playlist: <a href="{wu}" target="_blank" rel="noopener">{pt}</a>'
+
 _exp_vid_cards = '\n'.join(
     f'<div class="card"><h3>{html.escape(v["title"])}</h3>'
     f'<div class="video" style="margin:12px 0;aspect-ratio:16/9;width:100%">{iframe_html(v["video_id"], v["title"])}</div>'
-    f'<p class="note"><a href="{html.escape(v["url"], quote=True)}" target="_blank" rel="noopener">Watch on YouTube</a></p></div>'
+    f'<p class="note"><a href="{html.escape(v["url"], quote=True)}" target="_blank" rel="noopener">Watch on YouTube</a>{_exp_pl_suffix(v)}</p></div>'
     for v in _exp_videos[:24]
 ) or '<p>Full Volume II episodes sync automatically from @BasicEnglish40.</p>'
 
 _exp_short_rows = '\n'.join(
     f'<li><a href="{html.escape(it["url"], quote=True)}" target="_blank" rel="noopener">{html.escape(it["title"])}</a> '
-    f'<span style="color:var(--muted);font-size:13px">({html.escape(it.get("kind") or "video")})</span></li>'
+    f'<span style="color:var(--muted);font-size:13px">({html.escape(it.get("kind") or "video")})</span>{_exp_pl_suffix(it)}</li>'
     for it in _exp_all
 )
 _exp_content = f'''
@@ -738,6 +776,7 @@ _exp_content = f'''
 <h1>Book850 Expanded &mdash; Volume II</h1>
 <p>Beyond the canonical 850 Ogden core words (<a href="/words/">the core 850-word spiral &amp; sponsorship grid</a>), @BasicEnglish40 publishes extended lessons on compound derivations, prefixes like <em>over-</em>, and everyday English contrasts.</p>
 <div class="card"><strong>Canonical 850 spiral intact:</strong> Every single word from #1 to #850 remains untouched at <a href="/words/">/words/</a>. This Volume II catalog tracks additional YouTube lessons automatically without altering chapter word counts.</div>
+{_exp_playlists_card}
 <h2>Volume II Full Lessons ({len(_exp_videos)})</h2>
 {_exp_vid_cards}
 <h2>Full Volume II Index ({len(_exp_all)} items)</h2>
