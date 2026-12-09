@@ -390,7 +390,14 @@ CSS = (f':root{{{_DARK_VARS};color-scheme:dark}}'
  '#theme-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;'
  'stroke-width:2;stroke-linecap:round;stroke-linejoin:round}'
  '#theme-btn .moon{display:none}#theme-btn .book{display:inline}'
- '[data-theme=sepia] #theme-btn .moon{display:inline}[data-theme=sepia] #theme-btn .book{display:none}')
+ '[data-theme=sepia] #theme-btn .moon{display:inline}[data-theme=sepia] #theme-btn .book{display:none}'
+ '.visual-mnemonic{margin:20px 0;padding:14px 16px;background:var(--card);border:1px solid var(--border);border-radius:12px;text-align:center}'
+ '.visual-mnemonic img{display:block;max-width:min(100%,360px);height:auto;margin:0 auto 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg)}'
+ '.visual-mnemonic figcaption{font:14px/1.5 Arial,sans-serif;color:var(--muted)}'
+ '.mnemonic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin:12px 0}'
+ '.mnemonic-tile{display:block;padding:8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;text-align:center;font:600 13px/1.3 Arial,sans-serif;text-decoration:none !important;color:var(--head)}'
+ '.mnemonic-tile:hover{border-color:var(--accent)}'
+ '.mnemonic-tile img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;margin-bottom:6px}')
 _THEME_BTN = ('<button id="theme-btn" type="button" aria-label="Switch color theme" title="Dark / paper theme">'
  '<svg class="moon" viewBox="0 0 24 24" aria-hidden="true">'
  '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
@@ -636,6 +643,62 @@ _pl_data = json.load(open(_pl_path, encoding='utf-8')) if os.path.isfile(_pl_pat
 _pl_list = _pl_data.get('playlists') or []
 _pl_by_vid = _pl_data.get('by_video') or {}
 
+_pin_path = os.path.join(BASE, 'pin_map.json')
+_pin_data = json.load(open(_pin_path, encoding='utf-8')) if os.path.isfile(_pin_path) else {}
+_pin_by_word = _pin_data.get('by_word') or {}
+_pin_board_url = _pin_data.get('board_url') or 'https://www.pinterest.com/kraserge/basic-english/'
+_PIN_CYR_RE = re.compile(r'[\u0400-\u04FF]')
+
+
+def visual_mnemonic_for(w, num):
+    rec = _pin_by_word.get(str(w).strip().lower())
+    if not isinstance(rec, dict) or not rec.get('pin_url'):
+        return ''
+    pin_url = html.escape(str(rec['pin_url']).strip(), quote=True)
+    pin_img = str(rec.get('pin_image_url') or '').strip()
+    raw_title = str(rec.get('pin_title') or '').strip()
+    if _PIN_CYR_RE.search(raw_title) or not raw_title:
+        raw_title = f'Visual mnemonic for the Basic English word "{w}"'
+    esc_alt = html.escape(raw_title, quote=True)
+    img_html = ''
+    if pin_img and pin_img.startswith('https://i.pinimg.com/'):
+        esc_img = html.escape(pin_img, quote=True)
+        img_html = (
+            f'<a href="{pin_url}" target="_blank" rel="noopener noreferrer">'
+            f'<img src="{esc_img}" alt="{esc_alt}" loading="lazy" decoding="async"></a>'
+        )
+    return (
+        f'<figure class="visual-mnemonic">{img_html}'
+        f'<figcaption><strong>Visual Mnemonic:</strong> <em>{html.escape(w)}</em> (Word {num}/850) &mdash; '
+        f'<a href="{pin_url}" target="_blank" rel="noopener noreferrer">Open pin on Pinterest &rarr;</a>'
+        '</figcaption></figure>'
+    )
+
+
+def _words_mnemonic_block():
+    tiles = []
+    for n in sorted(num for num in CHAPTERS if CHAPTERS[num].get('type') == 'chapter'):
+        w = CHAPTERS[n]['word']
+        rec = _pin_by_word.get(str(w).strip().lower())
+        if isinstance(rec, dict) and str(rec.get('pin_image_url') or '').startswith('https://i.pinimg.com/'):
+            esc_img = html.escape(str(rec['pin_image_url']), quote=True)
+            tiles.append(
+                f'<a class="mnemonic-tile" href="{chap_path(n)}">'
+                f'<img src="{esc_img}" alt="Visual mnemonic for {html.escape(w)}" loading="lazy" decoding="async">'
+                f'<span>#{n} {html.escape(w)}</span></a>'
+            )
+            if len(tiles) >= 6:
+                break
+    if not tiles:
+        return ''
+    esc_board = html.escape(_pin_board_url, quote=True)
+    return (
+        '<section class="card" id="visual-mnemonics">'
+        '<strong>Visual Mnemonic Deck</strong> &mdash; every word from #1 to #850 has a visual cue card on Pinterest '
+        '(<a href="' + esc_board + '" target="_blank" rel="noopener noreferrer">Basic English Board &rarr;</a>):'
+        '<div class="mnemonic-grid">' + ''.join(tiles) + '</div></section>'
+    )
+
 
 def video_block_for(w, m):
     """Dual video (2026-11-01, per kraser's 'дуально и шортс и полное'):
@@ -711,6 +774,7 @@ ch0_content = f'''
 </div>
 <div id="directory">{dir_html()}</div>
 <p id="word-empty" class="note" hidden>No matching word found in Ogden&rsquo;s 850 Basic English list.</p>
+{_words_mnemonic_block()}
 </article>'''
 ch0_ld = ld({"@context":"https://schema.org","@type":"Book","name":"Book850",
  "description":"A novel that teaches itself English: chapter N introduces word N of Ogden's Basic English 850 and uses only words 1..N.",
@@ -901,6 +965,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
         prev_next += (f'<p style="font:15px/1.6 Arial,sans-serif;color:var(--muted)">'
                       f'Chapter {num+1} &mdash; word {num+1} of 850 &mdash; comes next.</p>')
     video_block = video_block_for(w, m)
+    mnemonic_block = visual_mnemonic_for(w, num)
     is_sponsored = bool(
         (m.get('sponsor') or '').strip()
         or (m.get('sponsored') or '').strip().lower() in ('1', 'true', 'yes')
@@ -921,6 +986,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
 <div class="card"><strong>{w}</strong> &mdash; {cat.replace('_',' ')}. {faq[0][1]}
 <br><br><strong>See it in the story:</strong> every sentence of Chapter {num} is built from words 1&ndash;{num}.
 </div>
+{mnemonic_block}
 
 <h2>FAQ</h2>
 {faq_html}
