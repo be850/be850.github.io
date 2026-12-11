@@ -590,8 +590,8 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=Tru
 <nav class="crumbs"><span>{crumbs}</span>{_THEME_BTN}</nav>
 {content}{aads_html}
 <footer>
-<p>Book850 &mdash; a novel that teaches itself English, one word per chapter, 850 words total.</p>
-<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
+<p>Book850 &mdash; a novel that teaches itself English, one word per chapter, 850 words total (KraSer &middot; Latvia).</p>
+<p><a href="/words/">Start here</a> &middot; <a href="/expanded/">Volume II</a> &middot; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">Chapter 1</a> &middot; <a href="https://www.sok.lv/">sok.lv</a> &middot; <a href="https://eli5.sok.lv/">eli5</a> &middot; <a href="https://neural.sok.lv/">neural</a> &middot; <a href="https://arcana.sok.lv/">arcana</a> &middot; <a href="https://skychapter.sok.lv/">skychapter</a> &middot; <a href="https://vita.sok.lv/">vita</a> &middot; <a href="https://papersky.sok.lv/">papersky</a> &middot; <a href="https://www.sok.lv/live/">Live</a> &middot; <a href="https://web.tribute.tg/d/IUB" target="_blank" rel="noopener noreferrer">Support</a> &middot; <a href="https://www.sok.lv/privacy/">Privacy</a></p>
 </footer>
 </main>
 {_CK_HTML}
@@ -798,6 +798,23 @@ print('wrote words/')
 # ---------- expanded / volume II (videos beyond the 850 canonical words) ----------
 _exp_path = os.path.join(BASE, 'expanded_catalog.json')
 _exp_data = json.load(open(_exp_path, encoding='utf-8')) if os.path.isfile(_exp_path) else {'items': [], 'videos': [], 'shorts': []}
+_rel_map_path = os.path.join(BASE, 'related_map.json')
+_REL_MAP = json.load(open(_rel_map_path, encoding='utf-8')) if os.path.isfile(_rel_map_path) else {}
+
+
+def related_block_for(word):
+    items = _REL_MAP.get(str(word or '').strip().lower()) or []
+    if not items:
+        return ''
+    lis = ''.join(
+        '<li>'
+        f'<strong><a href="{html.escape(str(it["url"]), quote=True)}">{html.escape(str(it["label"]))}</a>:</strong> '
+        f'<a href="{html.escape(str(it["url"]), quote=True)}">{html.escape(str(it["title"]))}</a>'
+        + (f' &mdash; <span style="color:var(--muted)">{html.escape(str(it["desc"]))}</span>' if it.get('desc') else '')
+        + '</li>'
+        for it in items
+    )
+    return f'\n<aside class="card related-network" aria-label="Related across sok.lv"><h3>Related across sok.lv</h3><ul>{lis}</ul></aside>'
 _exp_videos = _exp_data.get('videos') or []
 _exp_shorts = _exp_data.get('shorts') or []
 _exp_all = _exp_data.get('items') or (_exp_videos + _exp_shorts)
@@ -966,6 +983,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
                       f'Chapter {num+1} &mdash; word {num+1} of 850 &mdash; comes next.</p>')
     video_block = video_block_for(w, m)
     mnemonic_block = visual_mnemonic_for(w, num)
+    related_block = related_block_for(w)
     is_sponsored = bool(
         (m.get('sponsor') or '').strip()
         or (m.get('sponsored') or '').strip().lower() in ('1', 'true', 'yes')
@@ -995,6 +1013,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
 
 <h2>Continue</h2>
 {prev_next}
+{related_block}
 </article>'''
     d = os.path.join(SITE, chap_path(num).strip('/')); os.makedirs(d, exist_ok=True)
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(
