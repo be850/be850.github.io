@@ -8,18 +8,18 @@
       "desc": "Every sentence you say starts as an invisible breath of air from your chest -- and ends as electricity inside your head."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-10/",
-      "title": "The Architecture of Endurance Under a Fresh New Moon",
-      "desc": "From restorative quiet to crisp intellectual command and realistic tests of physical endurance under a fresh new moon."
     }
   ],
   "come": [
@@ -38,11 +38,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
     }
   ],
   "get": [
@@ -54,18 +54,18 @@
       "desc": "Ask Western philosophy what the world is made of and you get a shelf of ingredients: earth, air, fire, water."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "give": [
@@ -77,21 +77,28 @@
       "desc": "Every adventure game gives you two things before the open world: a map and a set of equipment."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "go": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -105,13 +112,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-28/",
       "title": "Sky Chapter · Chapter 8 / Day 8 — “What It's Worth”",
       "desc": "The exact square is gone. The Moon has walked from 8° to 23° Cancer — 83.9%, waning gibbous — and yesterday's 0.12° bullseye..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "keep": [
@@ -123,21 +123,28 @@
       "desc": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins"
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "let": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -151,13 +158,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "make": [
@@ -169,18 +169,18 @@
       "desc": "Ask Western philosophy what the world is made of and you get a shelf of ingredients: earth, air, fire, water."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "vita",
-      "label": "Vita",
-      "url": "https://vita.sok.lv/weekly/2026-11-27-vitamin-c/",
-      "title": "Vitamin C — the molecule we stopped making",
-      "desc": "Vita note 3: vitamin C (L-ascorbic acid) as an organic molecule, with NIH ODS, EFSA and dated research — no dose advice."
     }
   ],
   "put": [
@@ -192,21 +192,28 @@
       "desc": "Ask Western philosophy what the world is made of and you get a shelf of ingredients: earth, air, fire, water."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "vita",
-      "label": "Vita",
-      "url": "https://vita.sok.lv/weekly/2026-11-27-vitamin-c/",
-      "title": "Vitamin C — the molecule we stopped making",
-      "desc": "Vita note 3: vitamin C (L-ascorbic acid) as an organic molecule, with NIH ODS, EFSA and dated research — no dose advice."
     }
   ],
   "seem": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -220,13 +227,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "vita",
-      "label": "Vita",
-      "url": "https://vita.sok.lv/weekly/2026-11-27-vitamin-c/",
-      "title": "Vitamin C — the molecule we stopped making",
-      "desc": "Vita note 3: vitamin C (L-ascorbic acid) as an organic molecule, with NIH ODS, EFSA and dated research — no dose advice."
     }
   ],
   "take": [
@@ -238,18 +238,18 @@
       "desc": "Why do parents keep telling you to eat your greens? Because of 13 tiny, invisible helpers called vitamins"
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "be": [
@@ -261,21 +261,28 @@
       "desc": "Ask Western philosophy what the world is made of and you get a shelf of ingredients: earth, air, fire, water."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "do": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -289,16 +296,16 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "have": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -312,13 +319,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "say": [
@@ -337,11 +337,11 @@
       "desc": "Vitamin D2, ergocalciferol, is a suntanned mushroom medicine with about 13 million American prescriptions filled yearly."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
     }
   ],
   "see": [
@@ -360,14 +360,21 @@
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
     }
   ],
   "send": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -381,17 +388,17 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "may": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -404,17 +411,17 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "will": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -427,13 +434,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "about": [
@@ -445,21 +445,28 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "across": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -473,17 +480,17 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-25/",
       "title": "Sky Chapter · Chapter 5 / Day 5 — “The Moon Changes Rooms”",
       "desc": "The full Moon packs up and moves house — out of Taurus, into Gemini, still 99.8% lit and standing across from the Sagittarius..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "after": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -496,17 +503,17 @@
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "against": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -519,17 +526,17 @@
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "among": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -542,17 +549,17 @@
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-11-30/",
-      "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
-      "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
     }
   ],
   "at": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -565,17 +572,17 @@
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
     }
   ],
   "before": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -588,16 +595,16 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "between": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -611,16 +618,16 @@
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-05/",
-      "title": "Sky Chapter · The Voltage Beneath the Floorboards",
-      "desc": "Yesterday's quiet hesitation snaps into sharp focus as a high-voltage square between Mars and Uranus electrifies the ground we..."
     }
   ],
   "by": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -634,13 +641,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "down": [
@@ -659,11 +659,11 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "from": [
@@ -682,11 +682,11 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-05/",
-      "title": "Sky Chapter · The Voltage Beneath the Floorboards",
-      "desc": "Yesterday's quiet hesitation snaps into sharp focus as a high-voltage square between Mars and Uranus electrifies the ground we..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "in": [
@@ -705,11 +705,11 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-05/",
-      "title": "Sky Chapter · The Voltage Beneath the Floorboards",
-      "desc": "Yesterday's quiet hesitation snaps into sharp focus as a high-voltage square between Mars and Uranus electrifies the ground we..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "off": [
@@ -721,18 +721,18 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "on": [
@@ -744,18 +744,18 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "over": [
@@ -767,18 +767,18 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "arcana",
       "label": "Arcana",
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
     }
   ],
   "through": [
@@ -797,14 +797,21 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "to": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -818,16 +825,16 @@
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
     }
   ],
   "under": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -841,13 +848,6 @@
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-11-30/",
-      "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
-      "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
     }
   ],
   "up": [
@@ -859,18 +859,18 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "with": [
@@ -898,6 +898,13 @@
   ],
   "as": [
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "eli5",
       "label": "ELI5",
       "url": "https://eli5.sok.lv/ghost-words/",
@@ -910,16 +917,16 @@
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "for": [
+    {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
     {
       "domain": "eli5",
       "label": "ELI5",
@@ -933,13 +940,6 @@
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "of": [
@@ -951,18 +951,18 @@
       "desc": "How random sounds put pictures in your brain: the invisible handshake between sound and meaning that makes language work."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "till": [
@@ -974,18 +974,18 @@
       "desc": "A medieval inheritance rule built brick walls down Kievan Rus's hallway: every son got a room, and split kept going."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "than": [
@@ -997,18 +997,18 @@
       "desc": "How random sounds put pictures in your brain: the invisible handshake between sound and meaning that makes language work."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "a": [
@@ -1020,18 +1020,18 @@
       "desc": "Before a word can step out into a sentence, it has to visit its closet and put on a special outfit."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "the": [
@@ -1089,18 +1089,18 @@
       "desc": "Every word carries a fossil record: etymology digs up the superpower hidden inside the words you say all day."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "every": [
@@ -1112,18 +1112,18 @@
       "desc": "Every word carries a fossil record: etymology digs up the superpower hidden inside the words you say all day."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-29/",
       "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "little": [
@@ -1158,18 +1158,18 @@
       "desc": "Say these three words out loud: \"a\", \"an\", \"the\". They are so small that you never think about them."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "no": [
@@ -1181,18 +1181,18 @@
       "desc": "Look up after sunset and you may spot it: the brightest \"star\" in the sky, calm and beautiful. That is not a star."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "other": [
@@ -1204,18 +1204,18 @@
       "desc": "Why you can never say \"furnitures\": mass nouns name stuff the way a puddle names water - pieces need other grammar."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "some": [
@@ -1227,18 +1227,18 @@
       "desc": "Why you can never say \"furnitures\": mass nouns name stuff the way a puddle names water - pieces need other grammar."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
     }
   ],
   "such": [
@@ -1250,18 +1250,18 @@
       "desc": "Every word carries a fossil record: etymology digs up the superpower hidden inside the words you say all day."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "that": [
@@ -1273,18 +1273,18 @@
       "desc": "Every word carries a fossil record: etymology digs up the superpower hidden inside the words you say all day."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "this": [
@@ -1303,11 +1303,11 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-11-29/",
-      "title": "Sky Chapter · Chapter 9 / Day 9 — “When the Brake Says Yes”",
-      "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "i": [
@@ -1319,18 +1319,18 @@
       "desc": "Every word carries a fossil record: etymology digs up the superpower hidden inside the words you say all day."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-11-30/",
       "title": "Sky Chapter · Chapter 10 / Day 10 — “When the Yes Meets the Word”",
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ],
   "he": [
@@ -1372,11 +1372,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "who": [
@@ -1395,11 +1395,11 @@
       "desc": "The Moon has climbed to 21°47′ Leo — 63.8%, waning gibbous — and pulled up beside Jupiter at 26°45′, a..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
     }
   ],
   "and": [
@@ -1418,11 +1418,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "because": [
@@ -1441,11 +1441,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "but": [
@@ -1464,11 +1464,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "or": [
@@ -1487,11 +1487,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "if": [
@@ -1533,11 +1533,11 @@
       "desc": "Vitamin C is the staple gun that locks collagen strands together - skip it and scurvy unzips your blood vessels."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "while": [
@@ -1556,11 +1556,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "how": [
@@ -1579,11 +1579,11 @@
       "desc": "The Moon has crossed into Leo — 7°37′, 74.4%, waning gibbous — and the first thing she does is lock into the tightest line on..."
     },
     {
-      "domain": "neural",
-      "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "when": [
@@ -1710,18 +1710,18 @@
       "desc": "How random sounds put pictures in your brain: the invisible handshake between sound and meaning that makes language work."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
+    },
+    {
       "domain": "arcana",
       "label": "Arcana",
       "url": "https://arcana.sok.lv/episodes/2026-12-11/",
       "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
-    },
-    {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-05/",
-      "title": "Sky Chapter · The Voltage Beneath the Floorboards",
-      "desc": "Yesterday's quiet hesitation snaps into sharp focus as a high-voltage square between Mars and Uranus electrifies the ground we..."
     }
   ],
   "forward": [
@@ -1763,11 +1763,11 @@
       "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     },
     {
-      "domain": "skychapter",
-      "label": "Sky Chapter",
-      "url": "https://skychapter.sok.lv/archive/2026-12-01/",
-      "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
-      "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-02/",
+      "title": "Seven Pockets and One Task",
+      "desc": "Jānis and Anna organize their morning workshop in Riga, mastering the 7 Latvian cases and core verbs be, do, make, put, seem,..."
     }
   ],
   "near": [
@@ -1788,9 +1788,9 @@
     {
       "domain": "neural",
       "label": "Neural",
-      "url": "https://neural.sok.lv/episodes/2026-12-11/",
-      "title": "Behavioral Hijacking of World Models: Two-Stage Adversarial Attacks",
-      "desc": "A two-stage semantic-pixel adversarial attack can hijack video-generative world models by perturbing initial observations."
+      "url": "https://neural.sok.lv/episodes/2026-12-12/",
+      "title": "Context-Aware Sparse Inference Accelerates Pretrained Visual Editors",
+      "desc": "SLICE accelerates local image editing in pretrained models by running sparse token evaluations with periodic drift correction."
     }
   ],
   "now": [
@@ -1809,11 +1809,11 @@
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
     },
     {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-03/",
+      "title": "Words Traveling Between Towns",
+      "desc": "Learn Latvian possession with 'Man ir...', modal verbs varēt and gribēt, and BE850 words in a story from Sigulda station."
     }
   ],
   "out": [
@@ -1871,18 +1871,18 @@
       "desc": "Every child knows the game: whisper a sentence around the circle, and by the end it comes out hilariously changed."
     },
     {
+      "domain": "lv",
+      "label": "LV Story",
+      "url": "https://lv.sok.lv/chapters/chapter-01/",
+      "title": "First Step by the Daugava",
+      "desc": "Learn 6 core Latvian action verbs (come, get, give, go, keep, let), first-syllable stress, and long vowels in a morning walk by..."
+    },
+    {
       "domain": "skychapter",
       "label": "Sky Chapter",
       "url": "https://skychapter.sok.lv/archive/2026-12-01/",
       "title": "Sky Chapter · Chapter 11 / Day 11 — “When the Word Goes to Work”",
       "desc": "The Moon has crossed out of Leo and into Virgo — 5°35′, 52.8%, waning gibbous, one step from last quarter — and sat down beside..."
-    },
-    {
-      "domain": "arcana",
-      "label": "Arcana",
-      "url": "https://arcana.sok.lv/episodes/2026-12-11/",
-      "title": "The Architecture of Endurance: Pausing Before the Spark Sparks",
-      "desc": "From quiet tactical rest to a scattered spark and the art of dropping heavy baggage, today's Tarot reading explores endurance."
     }
   ]
 }

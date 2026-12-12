@@ -755,6 +755,38 @@ if os.path.isdir(SITE):
     shutil.rmtree(SITE)
 os.makedirs(SITE, exist_ok=True)
 
+_kr_vid_map_path = os.path.join(BASE, 'kraser_video_map.json')
+_KR_VID_MAP = json.load(open(_kr_vid_map_path, encoding='utf-8')) if os.path.isfile(_kr_vid_map_path) else {}
+
+
+def kraser_block_for(key='_hub'):
+    items = _KR_VID_MAP.get(str(key or '_hub').strip().lower()) or _KR_VID_MAP.get('_hub') or []
+    if not items:
+        return ''
+    v0 = items[0]
+    vid0 = str(v0.get('video_id') or '').strip()
+    tit0 = html.escape(str(v0.get('title') or '@kraser Linguistics Companion'), quote=True)
+    if not vid0 or not tit0:
+        return ''
+    wurl0 = html.escape(str(v0.get('watch_in_playlist_url') or v0.get('url') or f'https://www.youtube.com/watch?v={vid0}'), quote=True)
+    pl_tit0 = str(v0.get('playlist_title') or 'Linguistics').strip()
+    pl_url0 = html.escape(str(v0.get('playlist_url') or 'https://www.youtube.com/playlist?list=PLLJavad060kI'), quote=True)
+    more = ''.join(
+        f'<li><a href="{html.escape(str(it.get("watch_in_playlist_url") or it.get("url") or ""), quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(str(it.get("title") or ""))}</a></li>'
+        for it in items[1:3]
+        if it.get('video_id') and it.get('title')
+    )
+    more_html = f'<ul style="margin:8px 0 0;padding-left:20px">{more}</ul>' if more else ''
+    return (
+        '\n<aside class="card kraser-video" aria-label="Watch on @kraser">'
+        '<h3>@kraser Linguistics &amp; Vocabulary Companion</h3>'
+        f'<p><strong><a href="{wurl0}" target="_blank" rel="noopener noreferrer">{tit0}</a></strong>'
+        f' &middot; Watch in Playlist: <a href="{pl_url0}" target="_blank" rel="noopener noreferrer">{html.escape(pl_tit0)} &rarr;</a></p>'
+        f'<details style="margin:8px 0"><summary style="cursor:pointer;font-weight:600">Play @kraser explainer</summary>'
+        f'<div class="video" style="margin:10px 0;aspect-ratio:16/9;width:100%">{iframe_html(vid0, tit0)}</div></details>'
+        f'{more_html}</aside>'
+    )
+
 # ---------- chapter 0 (manifesto + directory) ----------
 m0 = CHAPTERS[0]
 ch0_content = f'''
@@ -775,6 +807,7 @@ ch0_content = f'''
 <div id="directory">{dir_html()}</div>
 <p id="word-empty" class="note" hidden>No matching word found in Ogden&rsquo;s 850 Basic English list.</p>
 {_words_mnemonic_block()}
+{kraser_block_for('_hub')}
 </article>'''
 ch0_ld = ld({"@context":"https://schema.org","@type":"Book","name":"Book850",
  "description":"A novel that teaches itself English: chapter N introduces word N of Ogden's Basic English 850 and uses only words 1..N.",
@@ -863,6 +896,7 @@ _exp_content = f'''
 <h2>Full Volume II Index ({len(_exp_all)} items)</h2>
 <p><input id="vol2-q" type="search" placeholder="Filter Volume II lessons..." aria-label="Filter Volume II lessons" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--text);font:15px Arial,sans-serif"></p>
 <ul id="vol2-list">{_exp_short_rows}</ul>
+{kraser_block_for('_hub')}
 <p><a href="/words/">&larr; Back to the 850-word directory</a></p>
 </article>
 <script>(function(){{var i=document.getElementById("vol2-q"),l=document.getElementById("vol2-list");if(!i||!l)return;i.addEventListener("input",function(){{var q=i.value.trim().toLowerCase(),ls=l.getElementsByTagName("li");for(var k=0;k<ls.length;k++){{ls[k].style.display=ls[k].textContent.toLowerCase().indexOf(q)!==-1?"":"none";}}}});}})();</script>'''
@@ -1013,6 +1047,7 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
 
 <h2>Continue</h2>
 {prev_next}
+{kraser_block_for(w)}
 {related_block}
 </article>'''
     d = os.path.join(SITE, chap_path(num).strip('/')); os.makedirs(d, exist_ok=True)
