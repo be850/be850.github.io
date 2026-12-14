@@ -130,6 +130,12 @@ IRREG = {'come':['comes','coming','came'],
 # Pre-mortem rule: a chapter page must carry >= MIN_WORDS words
 # (story + word-card + FAQ), otherwise it is thin content.
 MIN_WORDS = 300
+PEDAGOGICAL_ALLOWLIST = frozenset({
+    'chapter', 'word', 'meaning', 'example', 'question', 'answer',
+    'past', 'present', 'future', 'plural', 'singular', 'verb',
+    'noun', 'adjective', 'opposites', 'basic', 'english', 'lesson',
+})
+PEDAGOGICAL_MAX_CHAPTER = 250
 
 def bases_up_to(n):  # words #1..#n (1-based)
     return set(WORDS[:n])
@@ -272,6 +278,7 @@ del _slug_seen
 
 # ---------- validate all ----------
 print('== SPIRAL VALIDATOR ==')
+CHAPTER_METRICS = {}
 all_ok = True
 for num in sorted(CHAPTERS):
     m = CHAPTERS[num]
@@ -287,6 +294,14 @@ for num in sorted(CHAPTERS):
     ok, bad, ntok, intro = validate_chapter(num, m['word'], m['body'])
     nwords = page_words(m['body'], m['faq'])
     wok = nwords >= MIN_WORDS
+    CHAPTER_METRICS[num] = {
+        'chapter_num': num,
+        'total_words': len(WORDS),
+        'spiral_token_count': ntok,
+        'oov_count': len(bad),
+        'unique_oov': list(dict.fromkeys(bad)),
+        'used_intro': intro,
+    }
     print(f'  ch{num} "{m["word"]}": {"PASS" if ok else "FAIL"} | tokens={ntok} | page_words={nwords}{"" if wok else f" <{MIN_WORDS}!"} | introduces "{m["word"]}": {intro} | violations: {bad if bad else "none"}')
     all_ok &= ok and intro and wok
 if not all_ok:
@@ -345,6 +360,9 @@ CSS = (f':root{{{_DARK_VARS};color-scheme:dark}}'
  '.card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);padding:14px 18px;border-radius:10px;margin:20px 0}'
  '.card strong{font-family:Arial,sans-serif}'
  '.badge{display:inline-block;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(96,165,250,.32);border-radius:999px;padding:3px 10px;font:700 12px/1.4 Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}'
+ '.spiral-badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--badge-bg);color:var(--accent);border:1px solid rgba(96,165,250,.32);border-radius:999px;padding:4px 12px;font:700 12px/1.4 Arial,sans-serif;letter-spacing:.03em;margin:6px 0 14px}'
+ '.continuity-strip{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;font:14px/1.45 Arial,sans-serif;margin:14px 0 20px}'
+ '.continuity-strip strong{color:var(--head)}'
  '.progress{font:700 13px/1.4 Arial,sans-serif;letter-spacing:1px;color:var(--accent);text-transform:uppercase}'
  'table{border-collapse:collapse;width:100%;margin:14px 0;font-size:16px}'
  'th,td{border:1px solid var(--border);padding:8px 10px;text-align:left}'
@@ -1015,6 +1033,32 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
     else:
         prev_next += (f'<p style="font:15px/1.6 Arial,sans-serif;color:var(--muted)">'
                       f'Chapter {num+1} &mdash; word {num+1} of 850 &mdash; comes next.</p>')
+    metrics = CHAPTER_METRICS.get(num, {})
+    total_w = int(metrics.get('total_words') or len(WORDS) or 850)
+    m_oov = int(metrics.get('oov_count') or 0)
+    m_tok = int(metrics.get('spiral_token_count') or 0)
+    spiral_badge = (
+        f'<div class="spiral-badge" data-chapter="{num}" data-total="{total_w}" '
+        f'data-oov="{m_oov}" data-tokens="{m_tok}">'
+        f'SPIRAL: {num} / {total_w} words &middot; {m_oov} extra (OOV) words &middot; {m_tok} story words'
+        f'</div>'
+    )
+    if num > 1 and (num - 1) in CHAPTERS:
+        cont_prev = f'<span><strong>Previously:</strong> <a href="{chap_path(num-1)}">Ch {num-1}: {html.escape(CHAPTERS[num-1]["word"])}</a></span>'
+    else:
+        cont_prev = '<span><strong>Previously:</strong> <a href="/words/">Prologue &amp; 850 Grid</a></span>'
+    cont_today = f'<span><strong>Today:</strong> Ch {num} &mdash; {html.escape(w)} ({num}/{total_w})</span>'
+    if (num + 1) in CHAPTERS and CHAPTERS[num+1].get('type') == 'chapter':
+        cont_next = f'<span><strong>Next:</strong> <a href="{chap_path(num+1)}">Ch {num+1}: {html.escape(CHAPTERS[num+1]["word"])}</a></span>'
+    elif num < len(WORDS):
+        cont_next = f'<span><strong>Next:</strong> Ch {num+1}: {html.escape(WORDS[num])} (upcoming)</span>'
+    else:
+        cont_next = f'<span><strong>Next:</strong> Book complete ({total_w}/{total_w})</span>'
+    continuity_strip = (
+        '<nav class="card continuity-strip" aria-label="Chapter continuity">'
+        + cont_prev + cont_today + cont_next
+        + '</nav>'
+    )
     video_block = video_block_for(w, m)
     mnemonic_block = visual_mnemonic_for(w, num)
     related_block = related_block_for(w)
@@ -1029,6 +1073,8 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
 <article>
 <div class="progress">Chapter {num} &middot; Word {num} of 850 &middot; {cat}</div>
 <h1>{m['title']}</h1>
+{spiral_badge}
+{continuity_strip}
 {video_block}
 <div class="story">{story_html}</div>
 

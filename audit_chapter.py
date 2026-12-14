@@ -194,6 +194,8 @@ def audit(ch, cfg, A, base=None):
         A.check('prev nav', 'Previous word' in html_text)
     else:
         A.check('next nav/stub', ('Next word' in html_text) or ('comes next' in html_text))
+    A.check('continuity-strip present', 'class="card continuity-strip"' in html_text)
+    A.check('spiral-badge present', 'class="spiral-badge"' in html_text and f'SPIRAL: {ch} / 850' in html_text)
     # 10 placeholder
     A.check('no VIDEO SLOT placeholder', 'VIDEO SLOT' not in html_text)
     # 14 OG
