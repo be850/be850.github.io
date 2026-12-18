@@ -1,4 +1,3 @@
-<!-- plan: ch41 "of" (word 41): micro-arc = the say is of me, I am of the say; beat "The of says"; fragment: they made the say of me; teaser -> "till" (word 42) -->
 number: 41
 word: of
 title: Of

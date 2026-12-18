@@ -1,4 +1,3 @@
-<!-- plan: ch42 "till" (word 42): micro-arc = the say goes till the coming, the keep goes till the going; beat "The till says"; fragment: they kept the say of me till the coming; teaser -> "than" (word 43) -->
 number: 42
 word: till
 title: Till
