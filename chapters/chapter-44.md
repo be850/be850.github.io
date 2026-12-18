@@ -1,4 +1,3 @@
-<!-- plan: ch44 "a" (word 44): micro-arc = one of the says, till the one after says the one; beat "The a says"; fragment: they took the say of me from them; the say of me was a say, one of the says; teaser -> "the" (word 45) -->
 number: 44
 word: a
 title: A

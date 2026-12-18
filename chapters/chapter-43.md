@@ -1,4 +1,3 @@
-<!-- plan: ch43 "than" (word 43): micro-arc = the over/under of the two says; beat "The than says"; fragment: they put the say of me than the say of them, the say of them went over; teaser -> "a" (word 44) -->
 number: 43
 word: than
 title: Than
