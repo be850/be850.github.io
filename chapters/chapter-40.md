@@ -1,4 +1,3 @@
-<!-- plan: ch40 "for" (word 40): micro-arc = the send was for the say, the say was for the hero; beat "The for says"; fragment: they made the say for me; teaser -> "of" (word 41) -->
 number: 40
 word: for
 title: For

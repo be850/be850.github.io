@@ -1,4 +1,3 @@
-<!-- plan: ch39 "as" (word 39): micro-arc = the say goes as the keep goes; beat "The as says"; fragment: they saw me as them; teaser -> "for" (word 40) -->
 number: 39
 word: as
 title: As
