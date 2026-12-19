@@ -1,4 +1,3 @@
-<!-- plan: ch50 "much" (word 50): micro-arc = much measures what left the keep; they came for much of the keep, and the keep gave much; much of the say of him went out with them, take by take; yet a little of the say of him is with me, and the little is the thread to the word after much; after the much of it, the keep may give no more; beat "The much says"; fragment: they took much of the say of him from the keep; much of it went with them; the little with me is of him; teaser -> "no" (word 51) -->
 number: 50
 word: much
 title: Much

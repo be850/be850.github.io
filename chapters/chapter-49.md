@@ -1,4 +1,3 @@
-<!-- plan: ch49 "little" (word 49): micro-arc = little says the small take from the keep of all; every went through the keep one by one, and the keep was the keep of all; the take of me is a little of it, the keep keeps the all of it; the little of the keep is with me as the keep is with me; the one after little will come for much of it; beat "The little says"; fragment: a little of the say of him was with me after they went; the take of them was the keep of him; the little with me was the say of him; teaser -> "much" (word 50) -->
 number: 49
 word: little
 title: Little
