@@ -1,4 +1,3 @@
-<!-- plan: ch48 "every" (word 48): micro-arc = every says them one by one; the keep of all lets every say go by, one after one; the hero takes every one, the keep stays the keep; after every one, the one after every comes to the keep; beat "The every says"; fragment: every one of the says was the say of him; they took them one by one; every take of the keep was a take of the say of him; teaser -> "little" (word 49) -->
 number: 48
 word: every
 title: Every

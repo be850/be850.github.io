@@ -1,4 +1,3 @@
-<!-- plan: ch47 "any" (word 47): micro-arc = any says one of them, no matter which one; the keep of all opens, one goes out of it, the keep goes with the one; the one they took was any one of them - the take was one to them; beat "The any says"; fragment: any of the says may be the one they came for; they took any one of them; the say they took was the say of him; teaser -> "every" (word 48) -->
 number: 47
 word: any
 title: Any
