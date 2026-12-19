@@ -1,4 +1,3 @@
-<!-- plan: ch51 "no" (word 51): micro-arc = no ends the give; they came after the much of it, for the little of the say of him; the keep said no to them; no say of him goes from the keep; the little is with me and the keep keeps it with me; much measured the take, little measured the small take, no stops the take; the give of the keep of all came to no; beat "The no says"; fragment: they came for the little of him; the keep said no to them; no say of him went from the keep; the little of him is with me; it is me the keep keeps; teaser -> "other" (word 52) -->
 number: 51
 word: no
 title: No
