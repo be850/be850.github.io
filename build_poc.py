@@ -1000,9 +1000,11 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
     vid = (m.get('video') or '').strip()
     if vid and vt and vdur and vdate:
         jsonld += ld({"@context":"https://schema.org","@type":"VideoObject",
+          "@id":f"{DOMAIN}{chap_path(num)}#video-{vid}",
           "name":vt, "description":f"Full Basic English video lesson for the word \"{w}\" (word {num} of 850): meaning, grammar patterns and spoken examples.",
           "thumbnailUrl":[f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"],
           "uploadDate":iso_dt(vdate), "duration":vdur,
+          "contentUrl":f"https://www.youtube.com/watch?v={vid}",
           "embedUrl":f"https://www.youtube-nocookie.com/embed/{vid}",
           "publisher":{"@type":"Person","name":"BasicEnglish40"}})
     elif vid and not vdate:
@@ -1016,9 +1018,11 @@ for num in sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter'):
     sdate = (m.get('short_date') or '').strip()
     if sid and st and sdur and sdate:
         jsonld += ld({"@context":"https://schema.org","@type":"VideoObject",
+          "@id":f"{DOMAIN}{chap_path(num)}#short-{sid}",
           "name":st, "description":f"Quick vertical video lesson for the word \"{w}\" (word {num} of 850): the key rule in about a minute.",
           "thumbnailUrl":[f"https://i.ytimg.com/vi/{sid}/hqdefault.jpg"],
           "uploadDate":iso_dt(sdate), "duration":sdur,
+          "contentUrl":f"https://www.youtube.com/shorts/{sid}",
           "embedUrl":f"https://www.youtube-nocookie.com/embed/{sid}",
           "publisher":{"@type":"Person","name":"BasicEnglish40"}})
     elif sid and not sdate:
@@ -1122,21 +1126,7 @@ cover = page('Book850 — The Book That Teaches Itself',
  ld({"@context":"https://schema.org","@type":"WebSite","name":"Book850","url":DOMAIN,
      "description":"A novel that teaches itself English: 850 chapters, one new Ogden word per chapter.",
      "inLanguage":"en","image":f"{DOMAIN}/og.png",
-     "publisher":{"@type":"Person","name":AUTHOR}})
- + ld({"@context":"https://schema.org","@type":"VideoObject",
-     "name":TITLE_VIDEO['video_title'],
-     "description":"The whole Book850 method in one video: how 850 Basic English words cover almost everything you need to say.",
-     "thumbnailUrl":[f"https://i.ytimg.com/vi/{TITLE_VIDEO['video']}/hqdefault.jpg"],
-     "uploadDate":iso_dt(TITLE_VIDEO['video_date']), "duration":TITLE_VIDEO['video_duration'],
-     "embedUrl":f"https://www.youtube-nocookie.com/embed/{TITLE_VIDEO['video']}",
-     "publisher":{"@type":"Person","name":"BasicEnglish40"}})
- + ld({"@context":"https://schema.org","@type":"VideoObject",
-     "name":TITLE_SHORT['short_title'],
-     "description":"Quick vertical intro to Book850: fluent English from 850 words — the Word Builder secret in about a minute.",
-     "thumbnailUrl":[f"https://i.ytimg.com/vi/{TITLE_SHORT['short']}/hqdefault.jpg"],
-     "uploadDate":iso_dt(TITLE_SHORT['short_date']), "duration":TITLE_SHORT['short_duration'],
-     "embedUrl":f"https://www.youtube-nocookie.com/embed/{TITLE_SHORT['short']}",
-     "publisher":{"@type":"Person","name":"BasicEnglish40"}}),
+     "publisher":{"@type":"Person","name":AUTHOR}}),
  f'''<article>
 <div class="progress">850 words &middot; 850 chapters &middot; one story</div>
 <h1>The book begins with one word.</h1>
@@ -1144,8 +1134,8 @@ cover = page('Book850 — The Book That Teaches Itself',
 chapter N gives you word N and uses only the words you already know.
 By the last page you own all 850 words of Basic English &mdash; and the hero remembers who he is.</p>
 <p><a href="{chap_path(0)}" style="font:700 18px Arial">Open Chapter 0 &rarr;</a> &nbsp; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">or jump straight into Chapter 1: Come</a> &nbsp; <a href="/expanded/">Volume II ({len(_exp_all)} extra lessons)</a></p>
-<div class="video" style="margin:16px 0 8px;aspect-ratio:16/9;width:100%">{real_iframe(TITLE_VIDEO['video'], 'Book850 — the method in 850 words')}</div>
-<details class="short-toggle"><summary>In a hurry? Watch the quick version &mdash; {html.escape(TITLE_SHORT['short_title'])}</summary><div class="video-short vertical">{iframe_html(TITLE_SHORT['short'], 'Book850 — quick intro')}</div></details>
+<a class="kraser-yt-preview" href="https://www.youtube.com/watch?v={TITLE_VIDEO['video']}" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: {html.escape(TITLE_VIDEO['video_title'], quote=True)}" style="position:relative;display:block;margin:16px 0 8px;aspect-ratio:16/9;width:100%;overflow:hidden;border-radius:10px;background:#0b1220"><img src="https://i.ytimg.com/vi/{TITLE_VIDEO['video']}/hqdefault.jpg" alt="Watch on YouTube: {html.escape(TITLE_VIDEO['video_title'], quote=True)}" loading="lazy" decoding="async" width="480" height="360" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:10px"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.48rem .95rem;border-radius:999px;background:rgba(11,18,32,.86);border:1px solid rgba(255,255,255,.28);color:#f8fafc;font-weight:700;font-size:.9rem;letter-spacing:.01em;white-space:nowrap">&#9654; Watch on YouTube</span></a>
+<details class="short-toggle"><summary>In a hurry? Watch the quick version &mdash; {html.escape(TITLE_SHORT['short_title'])}</summary><a class="kraser-yt-preview" href="https://www.youtube.com/shorts/{TITLE_SHORT['short']}" target="_blank" rel="noopener noreferrer" aria-label="Watch Short on YouTube: {html.escape(TITLE_SHORT['short_title'], quote=True)}" style="position:relative;display:block;margin:10px auto;max-width:320px;aspect-ratio:9/16;overflow:hidden;border-radius:10px;background:#0b1220"><img src="https://i.ytimg.com/vi/{TITLE_SHORT['short']}/hqdefault.jpg" alt="Watch Short on YouTube: {html.escape(TITLE_SHORT['short_title'], quote=True)}" loading="lazy" decoding="async" width="480" height="360" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:10px"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.45rem .85rem;border-radius:999px;background:rgba(11,18,32,.86);border:1px solid rgba(255,255,255,.28);color:#f8fafc;font-weight:700;font-size:.85rem;white-space:nowrap">&#9654; Watch Short</span></a></details>
 <h2>The idea, in six minutes</h2>
 <p>The whole method on one video: how 850 simple words cover almost everything you ever need to say &mdash; and how this book feeds them to you one chapter at a time. In a hurry? There is a quick vertical version too.</p>
 </article>''')
