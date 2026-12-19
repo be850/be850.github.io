@@ -1,4 +1,3 @@
-<!-- plan: ch45 "the" (word 45): micro-arc = the one out of the says, till the one after says the says as one; beat "The the says"; fragment: they put the before the say of me; the say of me was the say, the one they came for; teaser -> "all" (word 46) -->
 number: 45
 word: the
 title: The

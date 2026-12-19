@@ -1,4 +1,3 @@
-<!-- plan: ch46 "all" (word 46): micro-arc = the says of them come as one keep, till the one after takes one of them from all; beat "The all says"; fragment: they took all the says of me as one; the one they came for was in all of it; teaser -> "any" (word 47) -->
 number: 46
 word: all
 title: All
