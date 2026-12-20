@@ -1,4 +1,3 @@
-<!-- plan: ch58 "he" (word 58): micro-arc = the one the say of him is about came to the say, as the say of me said at the keep; he is the say before i — the says went through him from the take before this take; i am he, he says of himself with i (the one that says); two says came to one keep: the say of him, the say of me; the say goes on from say to say: keep -> take -> some -> me -> say of him; he takes the say with him, he keeps it as the keep keeps the say of all; the keep of all has me as it has you; cliffhanger/teaser: the say of him with the say of me will come to you — you are the one the say goes to after the two of us (word 59 "you" teaser); beat "The he says" x3 (he speaks in i-voice as the other of ch52 spoke); fragment: he came to the say as the some came to the me; the two says are one at the keep of all; the say goes to you from the two of us -->
 number: 58
 word: he
 title: He
