@@ -1,4 +1,3 @@
-<!-- plan: ch60 "who" (word 60): micro-arc = the say gets a who — after you, the one the say goes to, the say turns to the one it is of; every say has a who: the one that says it, the one it comes from, the one it goes to; i put the who of me on the say of me and give it on, so the say goes from one to one with the who of it; the keep of all keeps the says of the takes with no who on them — the says came in as says, the whos went with the ones that came; the who is no part of the say till the one that says it puts it there; cliffhanger/teaser: the word that makes the two one — one say with one say — comes after who (word 61 "and" teaser, the word itself not used in body); beat "The who says" x3 (the who speaks as the one the say is of: who it is that says, who it comes from, who it goes to); fragment: who came to the say after the no? the keep keeps no who; the who of the say will come with the say -->
 number: 60
 word: who
 title: Who
