@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-22T13:11:35Z",
-  "total": 490,
+  "generated_at": "2026-12-22T20:11:36Z",
+  "total": 499,
   "playlists": [
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -163,6 +163,96 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "UClkoxJO9Jk",
+      "title": "Not Just a Box! Why Lockers Need Locks (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/UClkoxJO9Jk",
+      "playlists": []
+    },
+    {
+      "video_id": "7DU3oty10mw",
+      "title": "Broken Grammar Puzzle: Why \"She Locking\" Needs \"Is\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/7DU3oty10mw",
+      "playlists": []
+    },
+    {
+      "video_id": "VAuP4aWQQv8",
+      "title": "1 Beat vs. 2 Beats: Why \"Marked\" Changes Meaning! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/VAuP4aWQQv8",
+      "playlists": []
+    },
+    {
+      "video_id": "6ivnblDUmMM",
+      "title": "Trapped Underground! What a \"Miner\" Really Does (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/6ivnblDUmMM",
+      "playlists": []
+    },
+    {
+      "video_id": "JcJ--INLQyU",
+      "title": "Not Note-Taking! Why \"Noted\" Means Famous (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/JcJ--INLQyU",
+      "playlists": []
+    },
+    {
+      "video_id": "HNIVmBiZ8J8",
+      "title": "Layer Up! Outer vs. Outermore vs. Outermost (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/HNIVmBiZ8J8",
+      "playlists": []
+    },
+    {
+      "video_id": "PngJYelkhUc",
+      "title": "Same Word, 2 Scales: Artist vs. Wall \"Painter\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/PngJYelkhUc",
+      "playlists": []
+    },
+    {
+      "video_id": "ts_rBN5YMuk",
+      "title": "Making Art vs. Art on the Wall: \"Painting\" Explained! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/ts_rBN5YMuk",
+      "playlists": []
+    },
+    {
+      "video_id": "Dzn13T-2Rh4",
+      "title": "Live Action vs. Done: Why \"Parting\" Beats \"Parted\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/Dzn13T-2Rh4",
+      "playlists": []
+    },
     {
       "video_id": "UMSTBLBDH7E",
       "title": "Even Teachers Are Learners! The \"Learner\" Rule (Simple English)",
@@ -6835,6 +6925,96 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "UClkoxJO9Jk",
+      "title": "Not Just a Box! Why Lockers Need Locks (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/UClkoxJO9Jk",
+      "playlists": []
+    },
+    {
+      "video_id": "7DU3oty10mw",
+      "title": "Broken Grammar Puzzle: Why \"She Locking\" Needs \"Is\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/7DU3oty10mw",
+      "playlists": []
+    },
+    {
+      "video_id": "VAuP4aWQQv8",
+      "title": "1 Beat vs. 2 Beats: Why \"Marked\" Changes Meaning! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/VAuP4aWQQv8",
+      "playlists": []
+    },
+    {
+      "video_id": "6ivnblDUmMM",
+      "title": "Trapped Underground! What a \"Miner\" Really Does (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/6ivnblDUmMM",
+      "playlists": []
+    },
+    {
+      "video_id": "JcJ--INLQyU",
+      "title": "Not Note-Taking! Why \"Noted\" Means Famous (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/JcJ--INLQyU",
+      "playlists": []
+    },
+    {
+      "video_id": "HNIVmBiZ8J8",
+      "title": "Layer Up! Outer vs. Outermore vs. Outermost (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/HNIVmBiZ8J8",
+      "playlists": []
+    },
+    {
+      "video_id": "PngJYelkhUc",
+      "title": "Same Word, 2 Scales: Artist vs. Wall \"Painter\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/PngJYelkhUc",
+      "playlists": []
+    },
+    {
+      "video_id": "ts_rBN5YMuk",
+      "title": "Making Art vs. Art on the Wall: \"Painting\" Explained! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/ts_rBN5YMuk",
+      "playlists": []
+    },
+    {
+      "video_id": "Dzn13T-2Rh4",
+      "title": "Live Action vs. Done: Why \"Parting\" Beats \"Parted\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-22",
+      "url": "https://www.youtube.com/shorts/Dzn13T-2Rh4",
+      "playlists": []
     },
     {
       "video_id": "UMSTBLBDH7E",
