@@ -6,10 +6,10 @@ type: chapter
 published: 2026-12-16
 short_date: 
 short_duration: 
-short_title: 
+short_title: How the Word "SO" Powers English Logic! 🚪🔒 (The One-Way Grammar Arrow)
 short: ZEaAqNpErPo
 video_date: 
-video_duration: 
+video_duration: PT4M55S
 video_title: The Two-Letter Powerhouse: 3 Secret Jobs of the Word "SO" (Basic English)
 video: TIRYtgCaSP0
 faq-q: What does "so" mean in Basic English?

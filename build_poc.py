@@ -806,21 +806,31 @@ def kraser_block_for(key='_hub'):
     )
 
 # ---------- chapter 0 (manifesto + directory) ----------
+_pub_nums = sorted(n for n in CHAPTERS if CHAPTERS[n].get('type') == 'chapter')
+_pub_count = len(_pub_nums)
+_total_words = len(WORDS) or 850
+_upcoming_count = max(0, _total_words - _pub_count)
+_latest_num = _pub_nums[-1] if _pub_nums else 0
+_latest_word = CHAPTERS[_latest_num]['word'] if _latest_num else ''
 m0 = CHAPTERS[0]
 ch0_content = f'''
 <article>
-<div class="progress">Book850 &middot; Chapter 0 &middot; Word 0 of 850</div>
+<div class="progress">Book850 &middot; {_pub_count}/{_total_words} chapters published &middot; Chapter 0</div>
 <h1>{m0['title']}</h1>
 {md_html(linkify_story(m0['body'], 999))}
 {playlist_html()}
+<p class="note" id="book-progress"><strong>Progress:</strong> {_pub_count}/{_total_words} chapters published''' + (
+    f' &middot; latest: <a href="{chap_path(_latest_num)}">Chapter {_latest_num}: {html.escape(_latest_word)}</a>'
+    if _latest_num else ''
+) + f''' &middot; {_upcoming_count} upcoming.</p>
 <div class="word-controls">
   <input id="word-q" type="search" placeholder="Search 850 Basic English words (e.g. light, open, time)..." aria-label="Search 850 words" autocomplete="off">
   <div class="word-filters" role="group" aria-label="Filter words">
-    <button type="button" class="wf active" data-filter="all">All (850)</button>
-    <button type="button" class="wf" data-filter="published">Published</button>
-    <button type="button" class="wf" data-filter="upcoming">Upcoming</button>
+    <button type="button" class="wf active" data-filter="all">All ({_total_words})</button>
+    <button type="button" class="wf" data-filter="published">Published ({_pub_count})</button>
+    <button type="button" class="wf" data-filter="upcoming">Upcoming ({_upcoming_count})</button>
   </div>
-  <span id="word-count" class="word-count"></span>
+  <span id="word-count" class="word-count">{_pub_count}/{_total_words} published</span>
 </div>
 <div id="directory">{dir_html()}</div>
 <p id="word-empty" class="note" hidden>No matching word found in Ogden&rsquo;s 850 Basic English list.</p>
@@ -1128,12 +1138,15 @@ cover = page('Book850 — The Book That Teaches Itself',
      "inLanguage":"en","image":f"{DOMAIN}/og.png",
      "publisher":{"@type":"Person","name":AUTHOR}}),
  f'''<article>
-<div class="progress">850 words &middot; 850 chapters &middot; one story</div>
+<div class="progress">{_pub_count}/{_total_words} chapters published &middot; 850 words &middot; one story</div>
 <h1>The book begins with one word.</h1>
 <p style="font-size:19px">A novel that teaches you English as you read it:
 chapter N gives you word N and uses only the words you already know.
 By the last page you own all 850 words of Basic English &mdash; and the hero remembers who he is.</p>
-<p><a href="{chap_path(0)}" style="font:700 18px Arial">Open Chapter 0 &rarr;</a> &nbsp; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">or jump straight into Chapter 1: Come</a> &nbsp; <a href="/expanded/">Volume II ({len(_exp_all)} extra lessons)</a></p>
+<p><a href="{chap_path(0)}" style="font:700 18px Arial">Open Chapter 0 &rarr;</a> &nbsp; <a href="{chap_path(1) if 1 in CHAPTERS else '/words/'}">or jump straight into Chapter 1: Come</a>''' + (
+     f' &nbsp; <a href="{chap_path(_latest_num)}">Latest: Chapter {_latest_num} ({html.escape(_latest_word)}) &rarr;</a>'
+     if _latest_num > 1 else ''
+ ) + f''' &nbsp; <a href="/expanded/">Volume II ({len(_exp_all)} extra lessons)</a></p>
 <a class="kraser-yt-preview" href="https://www.youtube.com/watch?v={TITLE_VIDEO['video']}" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube: {html.escape(TITLE_VIDEO['video_title'], quote=True)}" style="position:relative;display:block;margin:16px 0 8px;aspect-ratio:16/9;width:100%;overflow:hidden;border-radius:10px;background:#0b1220"><img src="https://i.ytimg.com/vi/{TITLE_VIDEO['video']}/hqdefault.jpg" alt="Watch on YouTube: {html.escape(TITLE_VIDEO['video_title'], quote=True)}" loading="lazy" decoding="async" width="480" height="360" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:10px"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.48rem .95rem;border-radius:999px;background:rgba(11,18,32,.86);border:1px solid rgba(255,255,255,.28);color:#f8fafc;font-weight:700;font-size:.9rem;letter-spacing:.01em;white-space:nowrap">&#9654; Watch on YouTube</span></a>
 <details class="short-toggle"><summary>In a hurry? Watch the quick version &mdash; {html.escape(TITLE_SHORT['short_title'])}</summary><a class="kraser-yt-preview" href="https://www.youtube.com/shorts/{TITLE_SHORT['short']}" target="_blank" rel="noopener noreferrer" aria-label="Watch Short on YouTube: {html.escape(TITLE_SHORT['short_title'], quote=True)}" style="position:relative;display:block;margin:10px auto;max-width:320px;aspect-ratio:9/16;overflow:hidden;border-radius:10px;background:#0b1220"><img src="https://i.ytimg.com/vi/{TITLE_SHORT['short']}/hqdefault.jpg" alt="Watch Short on YouTube: {html.escape(TITLE_SHORT['short_title'], quote=True)}" loading="lazy" decoding="async" width="480" height="360" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:10px"><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.45rem .85rem;border-radius:999px;background:rgba(11,18,32,.86);border:1px solid rgba(255,255,255,.28);color:#f8fafc;font-weight:700;font-size:.85rem;white-space:nowrap">&#9654; Watch Short</span></a></details>
 <h2>The idea, in six minutes</h2>

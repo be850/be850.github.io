@@ -6,7 +6,7 @@ type: chapter
 published: 2026-12-21
 short_date: 
 short_duration: 
-short_title: 
+short_title: The Secret Verb Behind "AMOUNT"! 💧🌱 (How It Predicts the Future)
 short: OrgJEmRqq-I
 video_date: 
 video_duration: PT4M56S

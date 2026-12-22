@@ -6,10 +6,10 @@ type: chapter
 published: 2026-12-20
 short_date: 
 short_duration: 
-short_title: 
+short_title: What "ADDITION" Actually Does to Numbers! ➕🧱 (The Hidden Math Shift)
 short: gSHri8Omckc
 video_date: 
-video_duration: 
+video_duration: PT4M52S
 video_title: The Superpower of Simplicity: Why "ADDITION" is a Foundational Word (Basic English)
 video: oT9P2NRywbU
 faq-q: What does "addition" mean in Basic English?

@@ -6,10 +6,10 @@ type: chapter
 published: 2026-12-14
 short_date: 
 short_duration: 
-short_title: 
+short_title: The 3 Secret Identities of the Word "THERE"! 📍🧠 (Stop Making This Mistake)
 short: aCIBhoNl6Yw
 video_date: 
-video_duration: 
+video_duration: PT4M43S
 video_title: The Real Workhorse: 3 Secret Identities of the Word "THERE" (Basic English)
 video: iACKtQ48ftM
 faq-q: What does "there" mean in Basic English?
