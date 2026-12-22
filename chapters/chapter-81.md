@@ -4,8 +4,8 @@ title: Then
 url: /then/
 type: chapter
 published: 2026-12-07
-short_date: 
-short_duration: 
+short_date: 2026-08-27
+short_duration: PT1M7S
 short_title: Why the Word "THEN" Has 3 Completely Different Meanings! ⏳🔗 (Mastering English Logic)
 short: iZxV4keT8oA
 video_date: 

@@ -4,8 +4,8 @@ title: There
 url: /there/
 type: chapter
 published: 2026-12-14
-short_date: 
-short_duration: 
+short_date: 2026-08-28
+short_duration: PT59S
 short_title: The 3 Secret Identities of the Word "THERE"! 📍🧠 (Stop Making This Mistake)
 short: aCIBhoNl6Yw
 video_date: 
