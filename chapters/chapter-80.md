@@ -1,12 +1,11 @@
-<!-- plan: ch80 "still" (word 80): micro-arc = the go that is on keeps on under the say of it — the now put the say on the go while it came, the out gives the from when the go goes from the in of the keep, and the still is the say of the on of a go: while the go is on, the say of the one that made the go is still on it, and no out is on the go of it yet — no other one may take the go from the say of him while the say of him is on the go. bit "The still says" x3 (every go that is on keeps on till the out of it comes; the still is no from and no to — the where keeps the from and the to of every go, the when keeps the before and the after of it, and the still keeps no place and no time of the go: it is the on of the go that is on, and it keeps the go on under the say of it; still and out — while the go is on, the still is on it, and when the out comes, the still goes off the go with the say of it, for the out of the keep is the from of the go that goes, and no go is under two says of the on of it). fragment: the say of me was still on the go of me when the where took the go of me from the in of the keep — the go of me went out by the out of the keep, and the say of me was still on it after the out of it; no say went off the go of me, though the keep went far from it, and the one that had the go of me still under the say of him, though the go went from him by the out of the keep: It was me. arcs: before still came, the go that is on had no say of the on of it — the now said the go that came, the out said the go that went, and the go that was on between them kept on with no say of the on of it; after still came, the go that is on has the say of the still of it — no go is on with no say of the on of it: the say of the go that is on is on it still, and the out may take the go only with the from of it, as the still gave the on to it. teaser: after still comes word 81 "then" — still says the go that keeps on under the say of it, and then will say the after of the goes: one go after the other go (teaser of 81 stays out of the body). video: registry re-checked at draft W80.1 — be40 word-map still absent from the tree (BACKLOG #86), short/video fields honest-empty, dates null — honest nulls -->
 number: 80
 word: still
 title: Still
 url: /still/
 type: chapter
 published: 2026-11-30
-short_date:
-short_duration:
+short_date: 2026-08-27
+short_duration: PT1M5S
 short_title: How the Word "STILL" Manipulates Time in English! ⏳🌉 (The Timeline Bridge)
 short: _KUqwp0R_-k
 video_date:
