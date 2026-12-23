@@ -1,16 +1,26 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-22T06:16:39Z",
+  "generated_at": "2026-12-23T06:17:03Z",
   "total_playlists": 8,
-  "total_playlist_items": 1240,
-  "unique_videos": 1240,
+  "total_playlist_items": 1250,
+  "unique_videos": 1250,
   "playlists": [
     {
       "playlist_id": "PLOEoXkYLPedg",
       "title": "Endings",
       "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
-      "item_count": 40,
+      "item_count": 50,
       "video_ids": [
+        "Dzn13T-2Rh4",
+        "ts_rBN5YMuk",
+        "PngJYelkhUc",
+        "HNIVmBiZ8J8",
+        "JcJ--INLQyU",
+        "DNM5xx6kKzk",
+        "6ivnblDUmMM",
+        "VAuP4aWQQv8",
+        "7DU3oty10mw",
+        "UClkoxJO9Jk",
         "UMSTBLBDH7E",
         "MkYCDmugWlA",
         "D4cRBsg6ETw",
@@ -1311,13 +1321,103 @@
     }
   ],
   "by_video": {
+    "Dzn13T-2Rh4": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=Dzn13T-2Rh4&list=PLOEoXkYLPedg",
+        "position": 1
+      }
+    ],
+    "ts_rBN5YMuk": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=ts_rBN5YMuk&list=PLOEoXkYLPedg",
+        "position": 2
+      }
+    ],
+    "PngJYelkhUc": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=PngJYelkhUc&list=PLOEoXkYLPedg",
+        "position": 3
+      }
+    ],
+    "HNIVmBiZ8J8": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=HNIVmBiZ8J8&list=PLOEoXkYLPedg",
+        "position": 4
+      }
+    ],
+    "JcJ--INLQyU": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=JcJ--INLQyU&list=PLOEoXkYLPedg",
+        "position": 5
+      }
+    ],
+    "DNM5xx6kKzk": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=DNM5xx6kKzk&list=PLOEoXkYLPedg",
+        "position": 6
+      }
+    ],
+    "6ivnblDUmMM": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=6ivnblDUmMM&list=PLOEoXkYLPedg",
+        "position": 7
+      }
+    ],
+    "VAuP4aWQQv8": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=VAuP4aWQQv8&list=PLOEoXkYLPedg",
+        "position": 8
+      }
+    ],
+    "7DU3oty10mw": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=7DU3oty10mw&list=PLOEoXkYLPedg",
+        "position": 9
+      }
+    ],
+    "UClkoxJO9Jk": [
+      {
+        "playlist_id": "PLOEoXkYLPedg",
+        "title": "Endings",
+        "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=UClkoxJO9Jk&list=PLOEoXkYLPedg",
+        "position": 10
+      }
+    ],
     "UMSTBLBDH7E": [
       {
         "playlist_id": "PLOEoXkYLPedg",
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=UMSTBLBDH7E&list=PLOEoXkYLPedg",
-        "position": 1
+        "position": 11
       }
     ],
     "MkYCDmugWlA": [
@@ -1326,7 +1426,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=MkYCDmugWlA&list=PLOEoXkYLPedg",
-        "position": 2
+        "position": 12
       }
     ],
     "D4cRBsg6ETw": [
@@ -1335,7 +1435,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=D4cRBsg6ETw&list=PLOEoXkYLPedg",
-        "position": 3
+        "position": 13
       }
     ],
     "bmFqaP3KiP4": [
@@ -1344,7 +1444,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=bmFqaP3KiP4&list=PLOEoXkYLPedg",
-        "position": 4
+        "position": 14
       }
     ],
     "PPDNJszCvOI": [
@@ -1353,7 +1453,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=PPDNJszCvOI&list=PLOEoXkYLPedg",
-        "position": 5
+        "position": 15
       }
     ],
     "bh7h3DGbIF8": [
@@ -1362,7 +1462,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=bh7h3DGbIF8&list=PLOEoXkYLPedg",
-        "position": 6
+        "position": 16
       }
     ],
     "mQbBA0kDXjk": [
@@ -1371,7 +1471,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=mQbBA0kDXjk&list=PLOEoXkYLPedg",
-        "position": 7
+        "position": 17
       }
     ],
     "3TUUt_q-Vqk": [
@@ -1380,7 +1480,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=3TUUt_q-Vqk&list=PLOEoXkYLPedg",
-        "position": 8
+        "position": 18
       }
     ],
     "EiFKfvbKuUQ": [
@@ -1389,7 +1489,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=EiFKfvbKuUQ&list=PLOEoXkYLPedg",
-        "position": 9
+        "position": 19
       }
     ],
     "KKM2Jkdgs3c": [
@@ -1398,7 +1498,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=KKM2Jkdgs3c&list=PLOEoXkYLPedg",
-        "position": 10
+        "position": 20
       }
     ],
     "DhevlG8md3M": [
@@ -1407,7 +1507,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=DhevlG8md3M&list=PLOEoXkYLPedg",
-        "position": 11
+        "position": 21
       }
     ],
     "g605HFMqvMM": [
@@ -1416,7 +1516,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=g605HFMqvMM&list=PLOEoXkYLPedg",
-        "position": 12
+        "position": 22
       }
     ],
     "A0teZpI4Mtw": [
@@ -1425,7 +1525,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=A0teZpI4Mtw&list=PLOEoXkYLPedg",
-        "position": 13
+        "position": 23
       }
     ],
     "G4ZztS3ydnk": [
@@ -1434,7 +1534,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=G4ZztS3ydnk&list=PLOEoXkYLPedg",
-        "position": 14
+        "position": 24
       }
     ],
     "eIF_t72r7rU": [
@@ -1443,7 +1543,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=eIF_t72r7rU&list=PLOEoXkYLPedg",
-        "position": 15
+        "position": 25
       }
     ],
     "dSTF6-eHmS8": [
@@ -1452,7 +1552,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=dSTF6-eHmS8&list=PLOEoXkYLPedg",
-        "position": 16
+        "position": 26
       }
     ],
     "UhMBOElYKsE": [
@@ -1461,7 +1561,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=UhMBOElYKsE&list=PLOEoXkYLPedg",
-        "position": 17
+        "position": 27
       }
     ],
     "Ytoy0iItqSY": [
@@ -1470,7 +1570,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=Ytoy0iItqSY&list=PLOEoXkYLPedg",
-        "position": 18
+        "position": 28
       }
     ],
     "RGXZOCMSEgg": [
@@ -1479,7 +1579,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=RGXZOCMSEgg&list=PLOEoXkYLPedg",
-        "position": 19
+        "position": 29
       }
     ],
     "6uX-PNbYOyM": [
@@ -1488,7 +1588,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=6uX-PNbYOyM&list=PLOEoXkYLPedg",
-        "position": 20
+        "position": 30
       }
     ],
     "Zl4OKsqXZsQ": [
@@ -1497,7 +1597,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=Zl4OKsqXZsQ&list=PLOEoXkYLPedg",
-        "position": 21
+        "position": 31
       }
     ],
     "NEODM9sLukg": [
@@ -1506,7 +1606,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=NEODM9sLukg&list=PLOEoXkYLPedg",
-        "position": 22
+        "position": 32
       }
     ],
     "wdfF_nUrCFM": [
@@ -1515,7 +1615,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=wdfF_nUrCFM&list=PLOEoXkYLPedg",
-        "position": 23
+        "position": 33
       }
     ],
     "8JZmc2wUnAs": [
@@ -1524,7 +1624,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=8JZmc2wUnAs&list=PLOEoXkYLPedg",
-        "position": 24
+        "position": 34
       }
     ],
     "KoSmcVXnnco": [
@@ -1533,7 +1633,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=KoSmcVXnnco&list=PLOEoXkYLPedg",
-        "position": 25
+        "position": 35
       }
     ],
     "6yKxtF_xBYA": [
@@ -1542,7 +1642,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=6yKxtF_xBYA&list=PLOEoXkYLPedg",
-        "position": 26
+        "position": 36
       }
     ],
     "kvkWrwEbs_4": [
@@ -1551,7 +1651,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=kvkWrwEbs_4&list=PLOEoXkYLPedg",
-        "position": 27
+        "position": 37
       }
     ],
     "U471gefOdpI": [
@@ -1560,7 +1660,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=U471gefOdpI&list=PLOEoXkYLPedg",
-        "position": 28
+        "position": 38
       }
     ],
     "_SdsHlnOo1w": [
@@ -1569,7 +1669,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=_SdsHlnOo1w&list=PLOEoXkYLPedg",
-        "position": 29
+        "position": 39
       }
     ],
     "2jtJ8ikuLls": [
@@ -1578,7 +1678,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=2jtJ8ikuLls&list=PLOEoXkYLPedg",
-        "position": 30
+        "position": 40
       }
     ],
     "vsxqQrJQXn0": [
@@ -1587,7 +1687,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=vsxqQrJQXn0&list=PLOEoXkYLPedg",
-        "position": 31
+        "position": 41
       }
     ],
     "TeJvj8WH9wo": [
@@ -1596,7 +1696,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=TeJvj8WH9wo&list=PLOEoXkYLPedg",
-        "position": 32
+        "position": 42
       }
     ],
     "gdWikXo8cc4": [
@@ -1605,7 +1705,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=gdWikXo8cc4&list=PLOEoXkYLPedg",
-        "position": 33
+        "position": 43
       }
     ],
     "4BmK6YNRd_Y": [
@@ -1614,7 +1714,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=4BmK6YNRd_Y&list=PLOEoXkYLPedg",
-        "position": 34
+        "position": 44
       }
     ],
     "7lj3Ur3ULvI": [
@@ -1623,7 +1723,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=7lj3Ur3ULvI&list=PLOEoXkYLPedg",
-        "position": 35
+        "position": 45
       }
     ],
     "fSDXqIZt0LY": [
@@ -1632,7 +1732,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=fSDXqIZt0LY&list=PLOEoXkYLPedg",
-        "position": 36
+        "position": 46
       }
     ],
     "lyJ--pFWFPM": [
@@ -1641,7 +1741,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=lyJ--pFWFPM&list=PLOEoXkYLPedg",
-        "position": 37
+        "position": 47
       }
     ],
     "QO-gt4cKZ2g": [
@@ -1650,7 +1750,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=QO-gt4cKZ2g&list=PLOEoXkYLPedg",
-        "position": 38
+        "position": 48
       }
     ],
     "YSSEzVQIWQs": [
@@ -1659,7 +1759,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=YSSEzVQIWQs&list=PLOEoXkYLPedg",
-        "position": 39
+        "position": 49
       }
     ],
     "f0etc2-wtFU": [
@@ -1668,7 +1768,7 @@
         "title": "Endings",
         "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
         "watch_in_playlist_url": "https://www.youtube.com/watch?v=f0etc2-wtFU&list=PLOEoXkYLPedg",
-        "position": 40
+        "position": 50
       }
     ],
     "dpaf1Mox0kA": [
