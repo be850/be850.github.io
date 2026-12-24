@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-24T00:11:40Z",
-  "total": 509,
+  "generated_at": "2026-12-24T14:11:42Z",
+  "total": 518,
   "playlists": [
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -13,7 +13,7 @@
       "playlist_id": "PLOEoXkYLPedg",
       "title": "Endings",
       "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
-      "item_count": 50
+      "item_count": 60
     },
     {
       "playlist_id": "PLA8hzrFH6Agk",
@@ -164,6 +164,96 @@
   ],
   "shorts": [
     {
+      "video_id": "rrJlXg75aWI",
+      "title": "Flesh or Plastic? How \"-er\" Builds \"Reader\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/rrJlXg75aWI",
+      "playlists": []
+    },
+    {
+      "video_id": "wAvzLjXzZZs",
+      "title": "Gymnast, Machine, or Rock? How \"Roller\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/wAvzLjXzZZs",
+      "playlists": []
+    },
+    {
+      "video_id": "ZEsVSMCLwyM",
+      "title": "One Law, Two Worlds: Why Both Are \"Ruler\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/ZEsVSMCLwyM",
+      "playlists": []
+    },
+    {
+      "video_id": "o2Wsa-lDViI",
+      "title": "School Tool or Slang Mine? 4 Rules of \"Rubber\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/o2Wsa-lDViI",
+      "playlists": []
+    },
+    {
+      "video_id": "S3vH2pmg91g",
+      "title": "Modern Crew, Zero Sails: Who Is a \"Sailor\"? (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/S3vH2pmg91g",
+      "playlists": []
+    },
+    {
+      "video_id": "SpXvoUoV3LE",
+      "title": "Gasp, Disgust, or Boo? 3 Meanings of \"Shocking\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/SpXvoUoV3LE",
+      "playlists": []
+    },
+    {
+      "video_id": "OcprL8h13-g",
+      "title": "Not Just \"Surprised\"! Why \"Shocked\" Means Pain & Disbelief (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/OcprL8h13-g",
+      "playlists": []
+    },
+    {
+      "video_id": "uAmfe5bppDI",
+      "title": "One Suffix, Live Sky: How \"Snowing\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/uAmfe5bppDI",
+      "playlists": []
+    },
+    {
+      "video_id": "DUHHdmHj-Tk",
+      "title": "Vapor vs. Pot: Why \"Steamer\" Gets Its Name! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/DUHHdmHj-Tk",
+      "playlists": []
+    },
+    {
       "video_id": "6VasUQy8Z_A",
       "title": "One Dot vs. Live Line: How \"Playing\" Works! (Simple English)",
       "kind": "short",
@@ -171,7 +261,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/6VasUQy8Z_A",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=6VasUQy8Z_A&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "1p_w-ZDDYJM",
@@ -181,7 +278,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/1p_w-ZDDYJM",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=1p_w-ZDDYJM&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "Ys8mscS99Z8",
@@ -191,7 +295,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/Ys8mscS99Z8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Ys8mscS99Z8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "e0KB7InoQww",
@@ -201,7 +312,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/e0KB7InoQww",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=e0KB7InoQww&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "0REXJBVSjIo",
@@ -211,7 +329,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/0REXJBVSjIo",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=0REXJBVSjIo&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "6-VRkv5VyJc",
@@ -221,7 +346,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/6-VRkv5VyJc",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=6-VRkv5VyJc&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "nBODwdSJY48",
@@ -231,7 +363,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/nBODwdSJY48",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=nBODwdSJY48&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "SOE7FNEwPSU",
@@ -241,7 +380,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/SOE7FNEwPSU",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=SOE7FNEwPSU&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "ub9LNkyy3xI",
@@ -251,7 +397,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/ub9LNkyy3xI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=ub9LNkyy3xI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "-Dne41_a5f8",
@@ -261,7 +414,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/-Dne41_a5f8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=-Dne41_a5f8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "UClkoxJO9Jk",
@@ -7090,6 +7250,96 @@
       ]
     },
     {
+      "video_id": "rrJlXg75aWI",
+      "title": "Flesh or Plastic? How \"-er\" Builds \"Reader\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/rrJlXg75aWI",
+      "playlists": []
+    },
+    {
+      "video_id": "wAvzLjXzZZs",
+      "title": "Gymnast, Machine, or Rock? How \"Roller\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/wAvzLjXzZZs",
+      "playlists": []
+    },
+    {
+      "video_id": "ZEsVSMCLwyM",
+      "title": "One Law, Two Worlds: Why Both Are \"Ruler\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/ZEsVSMCLwyM",
+      "playlists": []
+    },
+    {
+      "video_id": "o2Wsa-lDViI",
+      "title": "School Tool or Slang Mine? 4 Rules of \"Rubber\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/o2Wsa-lDViI",
+      "playlists": []
+    },
+    {
+      "video_id": "S3vH2pmg91g",
+      "title": "Modern Crew, Zero Sails: Who Is a \"Sailor\"? (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/S3vH2pmg91g",
+      "playlists": []
+    },
+    {
+      "video_id": "SpXvoUoV3LE",
+      "title": "Gasp, Disgust, or Boo? 3 Meanings of \"Shocking\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/SpXvoUoV3LE",
+      "playlists": []
+    },
+    {
+      "video_id": "OcprL8h13-g",
+      "title": "Not Just \"Surprised\"! Why \"Shocked\" Means Pain & Disbelief (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/OcprL8h13-g",
+      "playlists": []
+    },
+    {
+      "video_id": "uAmfe5bppDI",
+      "title": "One Suffix, Live Sky: How \"Snowing\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/uAmfe5bppDI",
+      "playlists": []
+    },
+    {
+      "video_id": "DUHHdmHj-Tk",
+      "title": "Vapor vs. Pot: Why \"Steamer\" Gets Its Name! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-24",
+      "url": "https://www.youtube.com/shorts/DUHHdmHj-Tk",
+      "playlists": []
+    },
+    {
       "video_id": "6VasUQy8Z_A",
       "title": "One Dot vs. Live Line: How \"Playing\" Works! (Simple English)",
       "kind": "short",
@@ -7097,7 +7347,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/6VasUQy8Z_A",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=6VasUQy8Z_A&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "1p_w-ZDDYJM",
@@ -7107,7 +7364,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/1p_w-ZDDYJM",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=1p_w-ZDDYJM&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "Ys8mscS99Z8",
@@ -7117,7 +7381,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/Ys8mscS99Z8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Ys8mscS99Z8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "e0KB7InoQww",
@@ -7127,7 +7398,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/e0KB7InoQww",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=e0KB7InoQww&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "0REXJBVSjIo",
@@ -7137,7 +7415,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/0REXJBVSjIo",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=0REXJBVSjIo&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "6-VRkv5VyJc",
@@ -7147,7 +7432,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/6-VRkv5VyJc",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=6-VRkv5VyJc&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "nBODwdSJY48",
@@ -7157,7 +7449,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/nBODwdSJY48",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=nBODwdSJY48&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "SOE7FNEwPSU",
@@ -7167,7 +7466,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/SOE7FNEwPSU",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=SOE7FNEwPSU&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "ub9LNkyy3xI",
@@ -7177,7 +7483,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/ub9LNkyy3xI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=ub9LNkyy3xI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "-Dne41_a5f8",
@@ -7187,7 +7500,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-23",
       "url": "https://www.youtube.com/shorts/-Dne41_a5f8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=-Dne41_a5f8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "UClkoxJO9Jk",
