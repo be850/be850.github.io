@@ -9,8 +9,8 @@ short_duration:
 short_title: 
 short: 
 video_date: 
-video_duration: 
-video_title: 
+video_duration: PT5M40S
+video_title: Focus Your Mind: 2 Secret Uses of the Word "ATTENTION" (Basic English)
 video: 7B81lWB8dVk
 faq-q: What does "attention" mean in Basic English?
 faq-a: In Basic English, "attention" is a noun meaning the act of keeping the mind or the see focused on one thing, or giving notice and care to what is happening.

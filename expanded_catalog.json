@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-25T11:11:45Z",
-  "total": 518,
+  "generated_at": "2026-12-25T18:11:46Z",
+  "total": 525,
   "playlists": [
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -163,6 +163,76 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "dRSTn8FjRzE",
+      "title": "Double \"P\", Double Meaning: How \"Stopper\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/dRSTn8FjRzE",
+      "playlists": []
+    },
+    {
+      "video_id": "qY_G__uKn4k",
+      "title": "One Extra \"P\", Live Action: How \"Stopping\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/qY_G__uKn4k",
+      "playlists": []
+    },
+    {
+      "video_id": "vawrS9YhLmw",
+      "title": "Action or Problem? How \"Stopping Up\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/vawrS9YhLmw",
+      "playlists": []
+    },
+    {
+      "video_id": "0kmOhuihWiI",
+      "title": "Legs, Not Arms: How a \"Stretcher\" Moves a Boat! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/0kmOhuihWiI",
+      "playlists": []
+    },
+    {
+      "video_id": "Pk6ChboJseU",
+      "title": "Habit vs. Live Call: How \"Talking\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/Pk6ChboJseU",
+      "playlists": []
+    },
+    {
+      "video_id": "04Dj3kx82gI",
+      "title": "Skip Memorizing Jobs! How \"-er\" Builds \"Teacher\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/04Dj3kx82gI",
+      "playlists": []
+    },
+    {
+      "video_id": "PPLBq04LGp8",
+      "title": "Emotion, Office, or Hands? 3 Uses of \"Touching\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/PPLBq04LGp8",
+      "playlists": []
+    },
     {
       "video_id": "rrJlXg75aWI",
       "title": "Flesh or Plastic? How \"-er\" Builds \"Reader\"! (Simple English)",
@@ -7311,6 +7381,76 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "dRSTn8FjRzE",
+      "title": "Double \"P\", Double Meaning: How \"Stopper\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/dRSTn8FjRzE",
+      "playlists": []
+    },
+    {
+      "video_id": "qY_G__uKn4k",
+      "title": "One Extra \"P\", Live Action: How \"Stopping\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/qY_G__uKn4k",
+      "playlists": []
+    },
+    {
+      "video_id": "vawrS9YhLmw",
+      "title": "Action or Problem? How \"Stopping Up\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/vawrS9YhLmw",
+      "playlists": []
+    },
+    {
+      "video_id": "0kmOhuihWiI",
+      "title": "Legs, Not Arms: How a \"Stretcher\" Moves a Boat! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/0kmOhuihWiI",
+      "playlists": []
+    },
+    {
+      "video_id": "Pk6ChboJseU",
+      "title": "Habit vs. Live Call: How \"Talking\" Works! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/Pk6ChboJseU",
+      "playlists": []
+    },
+    {
+      "video_id": "04Dj3kx82gI",
+      "title": "Skip Memorizing Jobs! How \"-er\" Builds \"Teacher\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/04Dj3kx82gI",
+      "playlists": []
+    },
+    {
+      "video_id": "PPLBq04LGp8",
+      "title": "Emotion, Office, or Hands? 3 Uses of \"Touching\"! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/PPLBq04LGp8",
+      "playlists": []
     },
     {
       "video_id": "rrJlXg75aWI",
