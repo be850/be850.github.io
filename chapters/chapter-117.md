@@ -6,7 +6,7 @@ type: chapter
 published: 2026-12-25
 short_date: 
 short_duration: 
-short_title: 
+short_title: How "ATTEMPT" Turns an Action into an Object! ⏳⚙️ (The Antique Clock Fix)
 short: gjRmEcc15X8
 video_date: 
 video_duration: PT5M32S

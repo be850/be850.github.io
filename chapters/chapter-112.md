@@ -9,7 +9,7 @@ short_duration:
 short_title: 
 short: 
 video_date: 
-video_duration: 
+video_duration: PT4M3S
 video_title: The Multi-Tool Machine: Why the Word "APPARATUS" is Essential (Basic English)
 video: 6O1-X3kAjck
 faq-q: What does "apparatus" mean in Basic English?
