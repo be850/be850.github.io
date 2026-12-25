@@ -2,7 +2,7 @@
 """Book850 PoC builder: chapters/*.md -> static site with full SEO/AIO stack.
 Includes the SPIRAL VALIDATOR: chapter N may only use words 1..N + additions.
 Build FAILS on any constraint violation (грабли-prevention from day one)."""
-import json, re, html, os, sys, datetime, shutil
+import json, re, html, os, sys, datetime, shutil, struct, zlib
 from email.utils import format_datetime
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -572,6 +572,382 @@ def infolinks_block(show_ads=True):
     )
 
 
+_PWA_HEAD_LINKS_HTML = (
+    '<link rel="manifest" href="/manifest.json">\n'
+    '<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">\n'
+    '<link rel="apple-touch-icon" href="/assets/icon-192.png">'
+)
+
+_PWA_SW_REGISTER_HTML = (
+    "<script>if('serviceWorker'in navigator){window.addEventListener('load',function(){"
+    "navigator.serviceWorker.register('/sw.js',{scope:'/',updateViaCache:'none'}).catch(function(){});"
+    "});}</script>"
+)
+
+_BE850_PWA_SPEC = {
+    'cache_name': 'be850-static-v1',
+    'name': 'Book850 — Basic English 850',
+    'short_name': 'Book850',
+    'description': "A novel written word by word using Ogden's 850 Basic English words.",
+    'lang': 'en',
+    'theme_color': '#0B1220',
+    'background_color': '#0B1220',
+    'card_hex': '#131D31',
+    'border_hex': '#253552',
+    'accent_hex': '#60A5FA',
+    'accent2_hex': '#38BDF8',
+    'bg_rgb': (11, 18, 32),
+    'card_rgb': (19, 29, 49),
+    'border_rgb': (37, 53, 82),
+    'accent_rgb': (96, 165, 250),
+    'accent2_rgb': (56, 189, 248),
+    'monogram': '850',
+    'og_asset': '/og.png',
+}
+
+
+def _encode_rgb_png(rows, width, height):
+    raw = b''.join(rows)
+
+    def _chunk(ctype, data):
+        body = ctype + data
+        return struct.pack('>I', len(data)) + body + struct.pack('>I', zlib.crc32(body) & 0xFFFFFFFF)
+
+    ihdr = struct.pack('>IIBBBBB', width, height, 8, 2, 0, 0, 0)
+    return (
+        b'\x89PNG\r\n\x1a\n'
+        + _chunk(b'IHDR', ihdr)
+        + _chunk(b'IDAT', zlib.compress(raw, level=6))
+        + _chunk(b'IEND', b'')
+    )
+
+
+def _write_pwa_icon_png(path, size, spec):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    bg = bytes(spec['bg_rgb'])
+    card = bytes(spec['card_rgb'])
+    border = bytes(spec['border_rgb'])
+    accent = bytes(spec['accent_rgb'])
+    accent2 = bytes(spec['accent2_rgb'])
+    ink = bytes((241, 245, 249))
+
+    pad = int(size * 0.22)
+    inner_w = size - (2 * pad)
+    bdr = max(2, size // 64)
+    card_in = inner_w - (2 * bdr)
+    accent_h = max(6, size // 16)
+    accent_w = int(card_in * 0.70)
+    bar_h = max(4, size // 32)
+    bar_x = max(6, int(card_in * 0.14))
+
+    def _bar_row(color, width_frac):
+        bar_w = max(8, min(card_in - bar_x, int(card_in * width_frac)))
+        right_w = card_in - bar_x - bar_w
+        return (
+            b'\x00'
+            + bg * pad
+            + border * bdr
+            + card * bar_x
+            + color * bar_w
+            + card * right_w
+            + border * bdr
+            + bg * pad
+        )
+
+    bg_row = b'\x00' + bg * size
+    border_row = b'\x00' + bg * pad + border * inner_w + bg * pad
+    accent_row = (
+        b'\x00'
+        + bg * pad
+        + border * bdr
+        + accent * accent_w
+        + accent2 * (card_in - accent_w)
+        + border * bdr
+        + bg * pad
+    )
+    card_row = b'\x00' + bg * pad + border * bdr + card * card_in + border * bdr + bg * pad
+    bar1_row = _bar_row(accent, 0.56)
+    bar2_row = _bar_row(ink, 0.68)
+    bar3_row = _bar_row(accent2, 0.42)
+
+    body_top = pad + bdr + accent_h
+    body_bottom = size - pad - bdr
+    body_h = body_bottom - body_top
+    b1_start = body_top + int(body_h * 0.24)
+    b2_start = body_top + int(body_h * 0.46)
+    b3_start = body_top + int(body_h * 0.68)
+
+    rows = []
+    for y in range(size):
+        if y < pad or y >= size - pad:
+            rows.append(bg_row)
+        elif y < pad + bdr or y >= body_bottom:
+            rows.append(border_row)
+        elif y < body_top:
+            rows.append(accent_row)
+        elif b1_start <= y < b1_start + bar_h:
+            rows.append(bar1_row)
+        elif b2_start <= y < b2_start + bar_h:
+            rows.append(bar2_row)
+        elif b3_start <= y < b3_start + bar_h:
+            rows.append(bar3_row)
+        else:
+            rows.append(card_row)
+
+    with open(path, 'wb') as fh:
+        fh.write(_encode_rgb_png(rows, size, size))
+
+
+def render_pwa_icon_svg(spec):
+    monogram = str(spec['monogram'])
+    mono_esc = html.escape(monogram)
+    font_size = 168 if len(monogram) == 1 else (128 if len(monogram) == 2 else 108)
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" '
+        f'aria-label="{html.escape(str(spec["short_name"]), quote=True)}">\n'
+        f'  <rect width="512" height="512" fill="{spec["background_color"]}"/>\n'
+        f'  <rect x="96" y="96" width="320" height="320" rx="48" fill="{spec["card_hex"]}" '
+        f'stroke="{spec["border_hex"]}" stroke-width="8"/>\n'
+        f'  <rect x="136" y="132" width="168" height="16" rx="8" fill="{spec["accent_hex"]}"/>\n'
+        f'  <rect x="312" y="132" width="64" height="16" rx="8" fill="{spec["accent2_hex"]}"/>\n'
+        f'  <text x="256" y="294" text-anchor="middle" dominant-baseline="middle" '
+        f'font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-weight="800" '
+        f'font-size="{font_size}" fill="#F1F5F9">{mono_esc}</text>\n'
+        '</svg>\n'
+    )
+
+
+def render_pwa_manifest_json():
+    spec = _BE850_PWA_SPEC
+    manifest = {
+        'name': spec['name'],
+        'short_name': spec['short_name'],
+        'description': spec['description'],
+        'id': '/',
+        'start_url': '/',
+        'scope': '/',
+        'display': 'standalone',
+        'orientation': 'any',
+        'lang': spec['lang'],
+        'theme_color': spec['theme_color'],
+        'background_color': spec['background_color'],
+        'icons': [
+            {
+                'src': '/assets/icon-192.png',
+                'sizes': '192x192',
+                'type': 'image/png',
+                'purpose': 'any',
+            },
+            {
+                'src': '/assets/icon-512.png',
+                'sizes': '512x512',
+                'type': 'image/png',
+                'purpose': 'any',
+            },
+            {
+                'src': '/assets/icon-512.png',
+                'sizes': '512x512',
+                'type': 'image/png',
+                'purpose': 'maskable',
+            },
+            {
+                'src': '/assets/icon.svg',
+                'sizes': 'any',
+                'type': 'image/svg+xml',
+                'purpose': 'any',
+            },
+        ],
+    }
+    return json.dumps(manifest, indent=2, ensure_ascii=False) + '\n'
+
+
+def render_pwa_service_worker_js():
+    spec = _BE850_PWA_SPEC
+    short_name = spec['short_name']
+    precache_urls = ['/assets/icon-192.png', '/assets/icon-512.png', '/assets/icon.svg']
+    if spec.get('og_asset'):
+        precache_urls.append(spec['og_asset'])
+    offline_html = (
+        '<!DOCTYPE html>'
+        f'<html lang="{html.escape(spec["lang"], quote=True)}">'
+        '<head>'
+        '<meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        f'<meta name="theme-color" content="{spec["theme_color"]}">'
+        f'<title>Offline | {html.escape(short_name)}</title>'
+        '<style>'
+        f'body{{margin:0;min-height:100vh;display:grid;place-items:center;padding:1.5rem;'
+        f"font:16px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;"
+        f'background:{spec["background_color"]};color:#F1F5F9}}'
+        f'.card{{max-width:28rem;background:{spec["card_hex"]};border:1px solid {spec["border_hex"]};'
+        f'border-radius:14px;padding:1.5rem 1.75rem}}'
+        f'h1{{margin:0 0 .5rem;font-size:1.35rem;color:{spec["accent_hex"]}}}'
+        'p{margin:.5rem 0 1rem;color:#94A3B8}'
+        f'a{{display:inline-block;background:{spec["accent_hex"]};color:{spec["background_color"]};'
+        'text-decoration:none;font-weight:700;padding:.48rem 1rem;border-radius:999px}'
+        '</style>'
+        '</head>'
+        '<body>'
+        '<main class="card">'
+        f'<h1>You are offline — {html.escape(short_name)}</h1>'
+        '<p>Live pages and JSON snapshots stay network-first so stale data never sticks. Reconnect and try again.</p>'
+        '<a href="/">Retry</a>'
+        '</main>'
+        '</body>'
+        '</html>'
+    )
+    return '\n'.join([
+        f'// Lightweight read-only Service Worker for {short_name} (static assets only; strict network-first HTML & JSON).',
+        f'const STATIC_CACHE = {json.dumps(spec["cache_name"], ensure_ascii=False)};',
+        f'const SITE_SHORT_NAME = {json.dumps(short_name, ensure_ascii=False)};',
+        f'const STATIC_PRECACHE = {json.dumps(precache_urls, ensure_ascii=False)};',
+        f'const OFFLINE_HTML = {json.dumps(offline_html, ensure_ascii=False)};',
+        r'const STATIC_EXT_RE = /\.(?:png|svg|ico|webp|jpe?g|css|woff2?)$/i;',
+        '',
+        'function isJsonOrFeed(url, req) {',
+        "  const accept = (req.headers && req.headers.get('accept')) || '';",
+        '  return (',
+        "    url.pathname === '/network_snapshot.json' ||",
+        "    url.pathname.endsWith('.json') ||",
+        "    url.pathname.endsWith('.xml') ||",
+        "    url.pathname === '/llms.txt' ||",
+        "    url.pathname === '/robots.txt' ||",
+        "    accept.includes('application/json')",
+        '  );',
+        '}',
+        '',
+        'function isHtmlRequest(url, req) {',
+        "  const accept = (req.headers && req.headers.get('accept')) || '';",
+        '  return (',
+        "    req.mode === 'navigate' ||",
+        "    accept.includes('text/html') ||",
+        "    url.pathname.endsWith('/') ||",
+        "    url.pathname.endsWith('.html')",
+        '  );',
+        '}',
+        '',
+        'function isStaticAsset(pathname) {',
+        "  if (pathname === '/sw.js' || pathname === '/manifest.json') {",
+        '    return false;',
+        '  }',
+        '  return STATIC_EXT_RE.test(pathname);',
+        '}',
+        '',
+        "self.addEventListener('install', (event) => {",
+        '  event.waitUntil(',
+        '    caches',
+        '      .open(STATIC_CACHE)',
+        '      .then((cache) => Promise.all(STATIC_PRECACHE.map((u) => cache.add(u).catch(() => null))))',
+        '      .then(() => self.skipWaiting())',
+        '  );',
+        '});',
+        '',
+        "self.addEventListener('activate', (event) => {",
+        '  event.waitUntil(',
+        '    caches',
+        '      .keys()',
+        '      .then((keys) => Promise.all(keys.filter((k) => k !== STATIC_CACHE).map((k) => caches.delete(k))))',
+        '      .then(() => self.clients.claim())',
+        '  );',
+        '});',
+        '',
+        "self.addEventListener('fetch', (event) => {",
+        '  const req = event.request;',
+        "  if (req.method !== 'GET') {",
+        '    return;',
+        '  }',
+        '  const url = new URL(req.url);',
+        "  if (url.origin !== self.location.origin || url.pathname === '/sw.js') {",
+        '    return;',
+        '  }',
+        '',
+        '  if (isJsonOrFeed(url, req)) {',
+        "    const accept = (req.headers && req.headers.get('accept')) || '';",
+        "    const isJson = url.pathname.endsWith('.json') || accept.includes('application/json');",
+        "    const netReq = req.mode === 'navigate'",
+        '      ? fetch(req)',
+        "      : fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });",
+        '    event.respondWith(',
+        '      netReq.catch(() => {',
+        '        if (isJson) {',
+        '          return new Response(',
+        '            JSON.stringify({',
+        '              offline: true,',
+        "              error: 'Network unavailable; live JSON snapshots are network-first so stale data never sticks.',",
+        '              path: url.pathname',
+        '            }),',
+        '            {',
+        '              status: 503,',
+        "              statusText: 'Service Unavailable',",
+        "              headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }",
+        '            }',
+        '          );',
+        '        }',
+        "        return new Response('Offline: ' + SITE_SHORT_NAME + ' feed unavailable.', {",
+        '          status: 503,',
+        "          statusText: 'Service Unavailable',",
+        "          headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' }",
+        '        });',
+        '      })',
+        '    );',
+        '    return;',
+        '  }',
+        '',
+        '  if (isHtmlRequest(url, req)) {',
+        "    const netReq = req.mode === 'navigate'",
+        '      ? fetch(req)',
+        "      : fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });",
+        '    event.respondWith(',
+        '      netReq.catch(() => new Response(OFFLINE_HTML, {',
+        '        status: 503,',
+        "        statusText: 'Service Unavailable',",
+        "        headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' }",
+        '      }))',
+        '    );',
+        '    return;',
+        '  }',
+        '',
+        '  if (isStaticAsset(url.pathname)) {',
+        '    event.respondWith(',
+        '      caches.open(STATIC_CACHE).then((cache) =>',
+        '        cache.match(req).then((cached) => {',
+        '          if (cached) {',
+        '            return cached;',
+        '          }',
+        '          return fetch(req)',
+        '            .then((res) => {',
+        "              if (res && res.ok && res.type === 'basic') {",
+        '                cache.put(req, res.clone());',
+        '              }',
+        '              return res;',
+        '            })',
+        "            .catch(() => new Response('', {",
+        '              status: 503,',
+        "              statusText: 'Service Unavailable',",
+        "              headers: { 'Cache-Control': 'no-store' }",
+        '            }));',
+        '        })',
+        '      )',
+        '    );',
+        '  }',
+        '});',
+        '',
+    ])
+
+
+def write_pwa_assets(site_dir):
+    assets_dir = os.path.join(site_dir, 'assets')
+    os.makedirs(assets_dir, exist_ok=True)
+    with open(os.path.join(site_dir, 'manifest.json'), 'w', encoding='utf-8') as fh:
+        fh.write(render_pwa_manifest_json())
+    with open(os.path.join(site_dir, 'sw.js'), 'w', encoding='utf-8') as fh:
+        fh.write(render_pwa_service_worker_js())
+    _write_pwa_icon_png(os.path.join(assets_dir, 'icon-192.png'), 192, _BE850_PWA_SPEC)
+    _write_pwa_icon_png(os.path.join(assets_dir, 'icon-512.png'), 512, _BE850_PWA_SPEC)
+    with open(os.path.join(assets_dir, 'icon.svg'), 'w', encoding='utf-8') as fh:
+        fh.write(render_pwa_icon_svg(_BE850_PWA_SPEC))
+
+
 def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=True):
     aads_html = aads_slot(show_ads=show_ads)
     il_html = infolinks_block(show_ads=show_ads)
@@ -596,6 +972,7 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=Tru
 <link rel="alternate" type="application/rss+xml" title="Book850" href="{DOMAIN}/rss.xml">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0B1220">
+{_PWA_HEAD_LINKS_HTML}
 {_THEME_HEAD_JS}
 <link rel="preconnect" href="https://i.ytimg.com">
 {ADS_HEAD if show_ads else ''}
@@ -616,6 +993,7 @@ def page(title, desc, canonical, crumbs, jsonld, content, extra='', show_ads=Tru
 {extra}
 {_THEME_JS}
 {_YT_JS}{il_html}
+{_PWA_SW_REGISTER_HTML}
 </body>
 </html>'''
 
@@ -1171,6 +1549,8 @@ og_src = os.path.join(BASE, 'assets', 'og.png')
 if os.path.exists(og_src):
     shutil.copy(og_src, os.path.join(SITE, 'og.png'))
     print('wrote og.png')
+write_pwa_assets(SITE)
+print('wrote manifest.json / sw.js / assets/icon-*')
 if IN_KEY:
     open(os.path.join(SITE, f'{IN_KEY}.txt'), 'w', encoding='utf-8').write(IN_KEY)
     print(f'wrote {IN_KEY}.txt (IndexNow key file)')
