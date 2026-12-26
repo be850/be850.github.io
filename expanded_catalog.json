@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-25T18:11:46Z",
-  "total": 525,
+  "generated_at": "2026-12-26T01:11:47Z",
+  "total": 528,
   "playlists": [
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -163,6 +163,36 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "H_0NYqBkNLA",
+      "title": "-2 to +3 Coins! How a \"Trader\" Makes Profit (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/H_0NYqBkNLA",
+      "playlists": []
+    },
+    {
+      "video_id": "qVLw4ieWV1E",
+      "title": "Person or Sneaker? Why \"Trainer\" Changes Sides! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/qVLw4ieWV1E",
+      "playlists": []
+    },
+    {
+      "video_id": "u0mfoX1Lclo",
+      "title": "Manual Is Not Enough! How \"Training\" Builds Skill (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/u0mfoX1Lclo",
+      "playlists": []
+    },
     {
       "video_id": "dRSTn8FjRzE",
       "title": "Double \"P\", Double Meaning: How \"Stopper\" Works! (Simple English)",
@@ -7381,6 +7411,36 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "H_0NYqBkNLA",
+      "title": "-2 to +3 Coins! How a \"Trader\" Makes Profit (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/H_0NYqBkNLA",
+      "playlists": []
+    },
+    {
+      "video_id": "qVLw4ieWV1E",
+      "title": "Person or Sneaker? Why \"Trainer\" Changes Sides! (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/qVLw4ieWV1E",
+      "playlists": []
+    },
+    {
+      "video_id": "u0mfoX1Lclo",
+      "title": "Manual Is Not Enough! How \"Training\" Builds Skill (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-25",
+      "url": "https://www.youtube.com/shorts/u0mfoX1Lclo",
+      "playlists": []
     },
     {
       "video_id": "dRSTn8FjRzE",
