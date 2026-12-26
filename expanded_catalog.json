@@ -1,6 +1,6 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-26T01:11:47Z",
+  "generated_at": "2026-12-26T06:16:03Z",
   "total": 528,
   "playlists": [
     {
@@ -13,7 +13,7 @@
       "playlist_id": "PLOEoXkYLPedg",
       "title": "Endings",
       "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
-      "item_count": 70
+      "item_count": 80
     },
     {
       "playlist_id": "PLA8hzrFH6Agk",
@@ -171,7 +171,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/H_0NYqBkNLA",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=H_0NYqBkNLA&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "qVLw4ieWV1E",
@@ -181,7 +188,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/qVLw4ieWV1E",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=qVLw4ieWV1E&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "u0mfoX1Lclo",
@@ -191,7 +205,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/u0mfoX1Lclo",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=u0mfoX1Lclo&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "dRSTn8FjRzE",
@@ -201,7 +222,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/dRSTn8FjRzE",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=dRSTn8FjRzE&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "qY_G__uKn4k",
@@ -211,7 +239,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/qY_G__uKn4k",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=qY_G__uKn4k&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "vawrS9YhLmw",
@@ -221,7 +256,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/vawrS9YhLmw",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=vawrS9YhLmw&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "0kmOhuihWiI",
@@ -231,7 +273,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/0kmOhuihWiI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=0kmOhuihWiI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "Pk6ChboJseU",
@@ -241,7 +290,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/Pk6ChboJseU",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Pk6ChboJseU&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "04Dj3kx82gI",
@@ -251,7 +307,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/04Dj3kx82gI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=04Dj3kx82gI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "PPLBq04LGp8",
@@ -261,7 +324,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/PPLBq04LGp8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=PPLBq04LGp8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "rrJlXg75aWI",
@@ -7420,7 +7490,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/H_0NYqBkNLA",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=H_0NYqBkNLA&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "qVLw4ieWV1E",
@@ -7430,7 +7507,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/qVLw4ieWV1E",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=qVLw4ieWV1E&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "u0mfoX1Lclo",
@@ -7440,7 +7524,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/u0mfoX1Lclo",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=u0mfoX1Lclo&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "dRSTn8FjRzE",
@@ -7450,7 +7541,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/dRSTn8FjRzE",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=dRSTn8FjRzE&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "qY_G__uKn4k",
@@ -7460,7 +7558,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/qY_G__uKn4k",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=qY_G__uKn4k&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "vawrS9YhLmw",
@@ -7470,7 +7575,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/vawrS9YhLmw",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=vawrS9YhLmw&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "0kmOhuihWiI",
@@ -7480,7 +7592,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/0kmOhuihWiI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=0kmOhuihWiI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "Pk6ChboJseU",
@@ -7490,7 +7609,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/Pk6ChboJseU",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Pk6ChboJseU&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "04Dj3kx82gI",
@@ -7500,7 +7626,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/04Dj3kx82gI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=04Dj3kx82gI&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "PPLBq04LGp8",
@@ -7510,7 +7643,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-25",
       "url": "https://www.youtube.com/shorts/PPLBq04LGp8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLOEoXkYLPedg",
+          "title": "Endings",
+          "url": "https://www.youtube.com/playlist?list=PLOEoXkYLPedg",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=PPLBq04LGp8&list=PLOEoXkYLPedg"
+        }
+      ]
     },
     {
       "video_id": "rrJlXg75aWI",
