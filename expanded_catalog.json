@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-27T06:17:05Z",
-  "total": 539,
+  "generated_at": "2026-12-27T19:11:53Z",
+  "total": 544,
   "playlists": [
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -163,6 +163,56 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "KRs5zyC3WPQ",
+      "title": "Absence vs Absences: How to Count What Isn't There (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/KRs5zyC3WPQ",
+      "playlists": []
+    },
+    {
+      "video_id": "_iLewo5x4gc",
+      "title": "How Tiny Holes Trap Water: Absorption Explained in Simple English",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/_iLewo5x4gc",
+      "playlists": []
+    },
+    {
+      "video_id": "7hAmRDC1_D0",
+      "title": "Steady Speed = Zero Acceleration? Simple English Physics",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/7hAmRDC1_D0",
+      "playlists": []
+    },
+    {
+      "video_id": "P7LAxMKAsUA",
+      "title": "Accept vs Acceptance: Why \"The Accept\" Is Wrong (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/P7LAxMKAsUA",
+      "playlists": []
+    },
+    {
+      "video_id": "iA43WNhz6Uc",
+      "title": "No Crime Scene, Still Guilty? Criminal \"Accessory\" Explained (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/iA43WNhz6Uc",
+      "playlists": []
+    },
     {
       "video_id": "ZM846lHQjzc",
       "title": "Not a Verb! Why \"Troubling\" Means Worry (Simple English)",
@@ -7668,6 +7718,56 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "KRs5zyC3WPQ",
+      "title": "Absence vs Absences: How to Count What Isn't There (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/KRs5zyC3WPQ",
+      "playlists": []
+    },
+    {
+      "video_id": "_iLewo5x4gc",
+      "title": "How Tiny Holes Trap Water: Absorption Explained in Simple English",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/_iLewo5x4gc",
+      "playlists": []
+    },
+    {
+      "video_id": "7hAmRDC1_D0",
+      "title": "Steady Speed = Zero Acceleration? Simple English Physics",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/7hAmRDC1_D0",
+      "playlists": []
+    },
+    {
+      "video_id": "P7LAxMKAsUA",
+      "title": "Accept vs Acceptance: Why \"The Accept\" Is Wrong (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/P7LAxMKAsUA",
+      "playlists": []
+    },
+    {
+      "video_id": "iA43WNhz6Uc",
+      "title": "No Crime Scene, Still Guilty? Criminal \"Accessory\" Explained (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-27",
+      "url": "https://www.youtube.com/shorts/iA43WNhz6Uc",
+      "playlists": []
     },
     {
       "video_id": "ZM846lHQjzc",
