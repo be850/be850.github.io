@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-28T06:17:04Z",
-  "total": 544,
+  "generated_at": "2026-12-28T16:11:56Z",
+  "total": 548,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
@@ -169,6 +169,46 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "83dc43cTcck",
+      "title": "No Plan = Accident? Why Intent Changes the Word (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/83dc43cTcck",
+      "playlists": []
+    },
+    {
+      "video_id": "Da-xKMxKLBM",
+      "title": "Active vs Passive Voice: Why \"Athena Helped Odysseus\" Sounds Stronger (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/Da-xKMxKLBM",
+      "playlists": []
+    },
+    {
+      "video_id": "w-MXjMR2Hf8",
+      "title": "Address Noun vs Verb: How One Stress Changes It (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/w-MXjMR2Hf8",
+      "playlists": []
+    },
+    {
+      "video_id": "Eh3jpIa9dNI",
+      "title": "Fun Trip != Adventure: What the Word Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/Eh3jpIa9dNI",
+      "playlists": []
+    },
     {
       "video_id": "KRs5zyC3WPQ",
       "title": "Absence vs Absences: How to Count What Isn't There (Simple English)",
@@ -7759,6 +7799,46 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "83dc43cTcck",
+      "title": "No Plan = Accident? Why Intent Changes the Word (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/83dc43cTcck",
+      "playlists": []
+    },
+    {
+      "video_id": "Da-xKMxKLBM",
+      "title": "Active vs Passive Voice: Why \"Athena Helped Odysseus\" Sounds Stronger (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/Da-xKMxKLBM",
+      "playlists": []
+    },
+    {
+      "video_id": "w-MXjMR2Hf8",
+      "title": "Address Noun vs Verb: How One Stress Changes It (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/w-MXjMR2Hf8",
+      "playlists": []
+    },
+    {
+      "video_id": "Eh3jpIa9dNI",
+      "title": "Fun Trip != Adventure: What the Word Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-28",
+      "url": "https://www.youtube.com/shorts/Eh3jpIa9dNI",
+      "playlists": []
     },
     {
       "video_id": "KRs5zyC3WPQ",
