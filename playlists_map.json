@@ -1,10 +1,23 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-27T06:17:05Z",
-  "total_playlists": 8,
-  "total_playlist_items": 1292,
-  "unique_videos": 1292,
+  "generated_at": "2026-12-28T06:17:04Z",
+  "total_playlists": 9,
+  "total_playlist_items": 1297,
+  "unique_videos": 1297,
   "playlists": [
+    {
+      "playlist_id": "PLBq-F-rGBP50",
+      "title": "Addendum",
+      "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+      "item_count": 5,
+      "video_ids": [
+        "iA43WNhz6Uc",
+        "P7LAxMKAsUA",
+        "7hAmRDC1_D0",
+        "_iLewo5x4gc",
+        "KRs5zyC3WPQ"
+      ]
+    },
     {
       "playlist_id": "PLOEoXkYLPedg",
       "title": "Endings",
@@ -1363,6 +1376,51 @@
     }
   ],
   "by_video": {
+    "iA43WNhz6Uc": [
+      {
+        "playlist_id": "PLBq-F-rGBP50",
+        "title": "Addendum",
+        "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=iA43WNhz6Uc&list=PLBq-F-rGBP50",
+        "position": 1
+      }
+    ],
+    "P7LAxMKAsUA": [
+      {
+        "playlist_id": "PLBq-F-rGBP50",
+        "title": "Addendum",
+        "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=P7LAxMKAsUA&list=PLBq-F-rGBP50",
+        "position": 2
+      }
+    ],
+    "7hAmRDC1_D0": [
+      {
+        "playlist_id": "PLBq-F-rGBP50",
+        "title": "Addendum",
+        "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=7hAmRDC1_D0&list=PLBq-F-rGBP50",
+        "position": 3
+      }
+    ],
+    "_iLewo5x4gc": [
+      {
+        "playlist_id": "PLBq-F-rGBP50",
+        "title": "Addendum",
+        "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=_iLewo5x4gc&list=PLBq-F-rGBP50",
+        "position": 4
+      }
+    ],
+    "KRs5zyC3WPQ": [
+      {
+        "playlist_id": "PLBq-F-rGBP50",
+        "title": "Addendum",
+        "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+        "watch_in_playlist_url": "https://www.youtube.com/watch?v=KRs5zyC3WPQ&list=PLBq-F-rGBP50",
+        "position": 5
+      }
+    ],
     "MZ_xdt8AD8A": [
       {
         "playlist_id": "PLOEoXkYLPedg",
