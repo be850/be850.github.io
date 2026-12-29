@@ -1,13 +1,13 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-28T16:11:56Z",
+  "generated_at": "2026-12-29T06:17:05Z",
   "total": 548,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
       "title": "Addendum",
       "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
-      "item_count": 5
+      "item_count": 10
     },
     {
       "playlist_id": "PLLda4pS-s5KA",
@@ -177,7 +177,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/83dc43cTcck",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=83dc43cTcck&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "Da-xKMxKLBM",
@@ -187,7 +194,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/Da-xKMxKLBM",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Da-xKMxKLBM&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "w-MXjMR2Hf8",
@@ -197,7 +211,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/w-MXjMR2Hf8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=w-MXjMR2Hf8&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "Eh3jpIa9dNI",
@@ -207,7 +228,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/Eh3jpIa9dNI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Eh3jpIa9dNI&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "KRs5zyC3WPQ",
@@ -7808,7 +7836,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/83dc43cTcck",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=83dc43cTcck&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "Da-xKMxKLBM",
@@ -7818,7 +7853,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/Da-xKMxKLBM",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Da-xKMxKLBM&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "w-MXjMR2Hf8",
@@ -7828,7 +7870,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/w-MXjMR2Hf8",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=w-MXjMR2Hf8&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "Eh3jpIa9dNI",
@@ -7838,7 +7887,14 @@
       "duration_iso": "",
       "upload_date": "2026-12-28",
       "url": "https://www.youtube.com/shorts/Eh3jpIa9dNI",
-      "playlists": []
+      "playlists": [
+        {
+          "playlist_id": "PLBq-F-rGBP50",
+          "title": "Addendum",
+          "url": "https://www.youtube.com/playlist?list=PLBq-F-rGBP50",
+          "watch_in_playlist_url": "https://www.youtube.com/watch?v=Eh3jpIa9dNI&list=PLBq-F-rGBP50"
+        }
+      ]
     },
     {
       "video_id": "KRs5zyC3WPQ",
