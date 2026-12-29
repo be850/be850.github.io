@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-29T06:17:05Z",
-  "total": 548,
+  "generated_at": "2026-12-29T13:11:59Z",
+  "total": 553,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
@@ -169,6 +169,56 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "mIuvt83vacs",
+      "title": "Stop Saying \"An Advice\": Advice vs Advise in 50 Seconds (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/mIuvt83vacs",
+      "playlists": []
+    },
+    {
+      "video_id": "OhiNiqDlhiY",
+      "title": "How to \"Age\" Whiskey Without Touching It (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/OhiNiqDlhiY",
+      "playlists": []
+    },
+    {
+      "video_id": "LjlOBegfWOs",
+      "title": "Manager vs Cleaning Spray: What \"Agent\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/LjlOBegfWOs",
+      "playlists": []
+    },
+    {
+      "video_id": "p6N3FTcrwug",
+      "title": "Why Agencies Don't Buy Your Work: How \"Agency\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/p6N3FTcrwug",
+      "playlists": []
+    },
+    {
+      "video_id": "TSElYR0CQkU",
+      "title": "Why \"Ago Ten Years\" Sounds Broken: The \"Ago\" Rule (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/TSElYR0CQkU",
+      "playlists": []
+    },
     {
       "video_id": "83dc43cTcck",
       "title": "No Plan = Accident? Why Intent Changes the Word (Simple English)",
@@ -7827,6 +7877,56 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "mIuvt83vacs",
+      "title": "Stop Saying \"An Advice\": Advice vs Advise in 50 Seconds (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/mIuvt83vacs",
+      "playlists": []
+    },
+    {
+      "video_id": "OhiNiqDlhiY",
+      "title": "How to \"Age\" Whiskey Without Touching It (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/OhiNiqDlhiY",
+      "playlists": []
+    },
+    {
+      "video_id": "LjlOBegfWOs",
+      "title": "Manager vs Cleaning Spray: What \"Agent\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/LjlOBegfWOs",
+      "playlists": []
+    },
+    {
+      "video_id": "p6N3FTcrwug",
+      "title": "Why Agencies Don't Buy Your Work: How \"Agency\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/p6N3FTcrwug",
+      "playlists": []
+    },
+    {
+      "video_id": "TSElYR0CQkU",
+      "title": "Why \"Ago Ten Years\" Sounds Broken: The \"Ago\" Rule (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-29",
+      "url": "https://www.youtube.com/shorts/TSElYR0CQkU",
+      "playlists": []
     },
     {
       "video_id": "83dc43cTcck",
