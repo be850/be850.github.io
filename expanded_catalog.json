@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-30T06:16:04Z",
-  "total": 553,
+  "generated_at": "2026-12-30T17:12:03Z",
+  "total": 558,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
@@ -169,6 +169,56 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "DdF8j5xKi2U",
+      "title": "Not Salary, Not Just Cash: What \"Allowance\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/DdF8j5xKi2U",
+      "playlists": []
+    },
+    {
+      "video_id": "XvVzaQDPnp8",
+      "title": "Don't Cross It: The Strict Rule of \"Along\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/XvVzaQDPnp8",
+      "playlists": []
+    },
+    {
+      "video_id": "kMV9gUQldFs",
+      "title": "Fix Robotic English: How \"Also\" Connects Ideas Naturally (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/kMV9gUQldFs",
+      "playlists": []
+    },
+    {
+      "video_id": "aDrDNElwIUQ",
+      "title": "Main Road Blocked? What \"Alternative\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/aDrDNElwIUQ",
+      "playlists": []
+    },
+    {
+      "video_id": "y7nS2YDiFbM",
+      "title": "Repeating Dots or Forever? Two Rules of \"Always\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/y7nS2YDiFbM",
+      "playlists": []
+    },
     {
       "video_id": "mIuvt83vacs",
       "title": "Stop Saying \"An Advice\": Advice vs Advise in 50 Seconds (Simple English)",
@@ -7912,6 +7962,56 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "DdF8j5xKi2U",
+      "title": "Not Salary, Not Just Cash: What \"Allowance\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/DdF8j5xKi2U",
+      "playlists": []
+    },
+    {
+      "video_id": "XvVzaQDPnp8",
+      "title": "Don't Cross It: The Strict Rule of \"Along\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/XvVzaQDPnp8",
+      "playlists": []
+    },
+    {
+      "video_id": "kMV9gUQldFs",
+      "title": "Fix Robotic English: How \"Also\" Connects Ideas Naturally (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/kMV9gUQldFs",
+      "playlists": []
+    },
+    {
+      "video_id": "aDrDNElwIUQ",
+      "title": "Main Road Blocked? What \"Alternative\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/aDrDNElwIUQ",
+      "playlists": []
+    },
+    {
+      "video_id": "y7nS2YDiFbM",
+      "title": "Repeating Dots or Forever? Two Rules of \"Always\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/y7nS2YDiFbM",
+      "playlists": []
     },
     {
       "video_id": "mIuvt83vacs",
