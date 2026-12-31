@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2026-12-31T06:17:08Z",
-  "total": 558,
+  "generated_at": "2026-12-31T14:12:06Z",
+  "total": 563,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
@@ -169,6 +169,56 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "_jivP7a3Twg",
+      "title": "No Moral Compass: What \"Ambition\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/_jivP7a3Twg",
+      "playlists": []
+    },
+    {
+      "video_id": "6xLK65BOwGw",
+      "title": "Turn Up Volume = Bigger Wave: What \"Amplitude\" Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/6xLK65BOwGw",
+      "playlists": []
+    },
+    {
+      "video_id": "_0Cb9GXa_ew",
+      "title": "One Heavy Weight, Zero Brakes: How an \"Anchor\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/_0Cb9GXa_ew",
+      "playlists": []
+    },
+    {
+      "video_id": "do1iY9XsZNY",
+      "title": "What \"Ankle\" Really Connects (And Why Ice Hurts It) | Simple English",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/do1iY9XsZNY",
+      "playlists": []
+    },
+    {
+      "video_id": "1SLJDHdYzHM",
+      "title": "Not Just Arms: The Rule Behind \"Appendage\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/1SLJDHdYzHM",
+      "playlists": []
+    },
     {
       "video_id": "DdF8j5xKi2U",
       "title": "Not Salary, Not Just Cash: What \"Allowance\" Really Means (Simple English)",
@@ -7997,6 +8047,56 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "_jivP7a3Twg",
+      "title": "No Moral Compass: What \"Ambition\" Really Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/_jivP7a3Twg",
+      "playlists": []
+    },
+    {
+      "video_id": "6xLK65BOwGw",
+      "title": "Turn Up Volume = Bigger Wave: What \"Amplitude\" Means (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/6xLK65BOwGw",
+      "playlists": []
+    },
+    {
+      "video_id": "_0Cb9GXa_ew",
+      "title": "One Heavy Weight, Zero Brakes: How an \"Anchor\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/_0Cb9GXa_ew",
+      "playlists": []
+    },
+    {
+      "video_id": "do1iY9XsZNY",
+      "title": "What \"Ankle\" Really Connects (And Why Ice Hurts It) | Simple English",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/do1iY9XsZNY",
+      "playlists": []
+    },
+    {
+      "video_id": "1SLJDHdYzHM",
+      "title": "Not Just Arms: The Rule Behind \"Appendage\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/1SLJDHdYzHM",
+      "playlists": []
     },
     {
       "video_id": "DdF8j5xKi2U",
