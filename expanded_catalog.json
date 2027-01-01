@@ -1,7 +1,7 @@
 {
   "channel": "@BasicEnglish40",
-  "generated_at": "2027-01-01T06:17:10Z",
-  "total": 563,
+  "generated_at": "2027-01-01T18:12:11Z",
+  "total": 567,
   "playlists": [
     {
       "playlist_id": "PLBq-F-rGBP50",
@@ -169,6 +169,46 @@
     }
   ],
   "shorts": [
+    {
+      "video_id": "py2U8yCBlMI",
+      "title": "Forms, Apps, and Cream: 4 Meanings of \"Application\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/py2U8yCBlMI",
+      "playlists": []
+    },
+    {
+      "video_id": "yqNpEy3qOiw",
+      "title": "Not a Wild Guess: How \"Approximation\" Works in Math (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/yqNpEy3qOiw",
+      "playlists": []
+    },
+    {
+      "video_id": "XdaPX5wFid4",
+      "title": "Final Say, No Court: How \"Arbitration\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/XdaPX5wFid4",
+      "playlists": []
+    },
+    {
+      "video_id": "xJp5CXiGZG8",
+      "title": "Lightning Is an Arc: How Electricity Jumps Air (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/xJp5CXiGZG8",
+      "playlists": []
+    },
     {
       "video_id": "_jivP7a3Twg",
       "title": "No Moral Compass: What \"Ambition\" Really Means (Simple English)",
@@ -8082,6 +8122,46 @@
           "watch_in_playlist_url": "https://www.youtube.com/watch?v=6s-6w8Kst-U&list=PLAF_m1QwGc_-4wqj9AT0qm0UaLwwBDje5"
         }
       ]
+    },
+    {
+      "video_id": "py2U8yCBlMI",
+      "title": "Forms, Apps, and Cream: 4 Meanings of \"Application\" (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/py2U8yCBlMI",
+      "playlists": []
+    },
+    {
+      "video_id": "yqNpEy3qOiw",
+      "title": "Not a Wild Guess: How \"Approximation\" Works in Math (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/yqNpEy3qOiw",
+      "playlists": []
+    },
+    {
+      "video_id": "XdaPX5wFid4",
+      "title": "Final Say, No Court: How \"Arbitration\" Works (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/XdaPX5wFid4",
+      "playlists": []
+    },
+    {
+      "video_id": "xJp5CXiGZG8",
+      "title": "Lightning Is an Arc: How Electricity Jumps Air (Simple English)",
+      "kind": "short",
+      "duration_s": 0,
+      "duration_iso": "",
+      "upload_date": "2027-01-01",
+      "url": "https://www.youtube.com/shorts/xJp5CXiGZG8",
+      "playlists": []
     },
     {
       "video_id": "_jivP7a3Twg",
