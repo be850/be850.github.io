@@ -21,11 +21,20 @@ The live copy is served on GitHub Pages (https://be850.sok.lv).
 - The pace gate `min_hours_between_chapters` in `config.json` keeps the drip
   human-sane; `workflow_dispatch` with `force: true` overrides it for
   calibration waves.
-- `build_poc.py` — validator + static generator: chapter pages, word
+- `build_poc.py` — validator + static generator: emits chapter pages, word
   directory, cover, `sitemap.xml`, `rss.xml`, `robots.txt`, `llms.txt`,
-  `404.html`, and JSON-LD (Book, WebSite, ItemList, Article, FAQPage,
-  DefinedTerm, BreadcrumbList, VideoObject once real upload dates arrive).
+  `manifest.json`, `sw.js`, `assets/icon-*`, `404.html`, `CNAME`, `.nojekyll`,
+  IndexNow key file, and JSON-LD (Book, WebSite, ItemList, Article, FAQPage,
+  DefinedTerm, BreadcrumbList, VideoObject once real upload dates arrive) into
+  gitignored `site/public/`.
+- GitHub Pages deploys solely from `site/public/` via
+  `.github/workflows/publish.yml` (`actions/upload-pages-artifact@v5`).
+  Repository root holds source/config/data/scripts rather than duplicated build
+  artifacts. Daily SPIRAL chapter publishing is orchestrated by `sok-engine`
+  (keeping the strict 0-OOV SPIRAL gate in `build_poc.py` and `audit_chapter.py`).
 - `publish_next.py` — wave publisher: `--n N`, `--force`, `--no-git`.
+- `audit_chapter.py` — post-build/live QA checking chapter markup, `sitemap.xml`,
+  `rss.xml`, `robots.txt`, `manifest.json`, `sw.js`, icons, and IndexNow key.
 
 ## Run locally
 

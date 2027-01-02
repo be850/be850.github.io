@@ -21,9 +21,14 @@ Audited for the LAST PUBLISHED chapter (state.json -> last_chapter, or --ch N):
  13. /words/ hub links the chapter
  14. OG tags (og:title, og:image, og:url)
  15. IndexNow key file answers 200
+ 16. PWA HTML wiring (<link rel="manifest"> + sw.js registration)
+ 17. PWA /manifest.json (standalone, start_url=/, icons) + icon files
+ 18. PWA /sw.js (network_snapshot.json, offline fallback, no forbidden tokens)
+ 19. /robots.txt present and references Sitemap: {domain}/sitemap.xml
 Exit 1 on any FAIL; WARNs (network-bound checks) never fail the run.
 """
 import json, os, re, subprocess, sys, time
+import xml.etree.ElementTree as ET
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'}
@@ -101,6 +106,22 @@ class Audit:
                 return 200, open(fn, encoding='utf-8').read()
             return 404, ''
         return fetch(self.root + path)
+
+    def exists(self, path):
+        """Check file/URL existence without decoding binary assets as UTF-8."""
+        if self.mode == 'artifact':
+            fn = os.path.join(self.root, path.lstrip('/'))
+            return 200 if (os.path.isfile(fn) and os.path.getsize(fn) > 0) else 404
+        url = self.root + path
+        try:
+            p = subprocess.run(
+                ['curl', '-s', '-o', '/dev/null', '-A', UA['User-Agent'],
+                 '--max-time', '25', '-w', '%{http_code}', url],
+                capture_output=True, text=True, timeout=30)
+            code = int((p.stdout or '').strip() or 0)
+            return code if code else None
+        except Exception:
+            return None
 
     def check(self, name, ok, detail=''):
         self.results.append(('OK' if ok else 'FAIL', name, detail))
@@ -206,13 +227,27 @@ def audit(ch, cfg, A, base=None):
     # 11 sitemap
     st, sm = A.get('/sitemap.xml')
     if st == 200:
+        try:
+            ET.fromstring(sm)
+            A.check('sitemap valid XML', True)
+        except ET.ParseError as exc:
+            A.check('sitemap valid XML', False, str(exc))
         A.check('sitemap has chapter', f'{dom}{page_path}' in sm)
+    elif A.mode == 'artifact':
+        A.check('sitemap.xml present', False, f'status {st}')
     else:
         A.warn('sitemap reachable', f'status {st}')
     # 12 rss
     st, rss = A.get('/rss.xml')
     if st == 200:
+        try:
+            ET.fromstring(rss)
+            A.check('rss valid XML', True)
+        except ET.ParseError as exc:
+            A.check('rss valid XML', False, str(exc))
         A.check('rss has chapter', page_path in rss)
+    elif A.mode == 'artifact':
+        A.check('rss.xml present', False, f'status {st}')
     else:
         A.warn('rss reachable', f'status {st}')
     # 13 hub
@@ -232,6 +267,63 @@ def audit(ch, cfg, A, base=None):
                 A.warn('indexnow key file', f'status {st}')
         else:
             A.check('indexnow key file', st == 200)
+    # 16 PWA HTML wiring
+    A.check('pwa manifest link', '<link rel="manifest" href="/manifest.json">' in html_text)
+    A.check('pwa sw register', "navigator.serviceWorker.register('/sw.js'" in html_text)
+    # 17 PWA manifest.json + icons
+    st, m_txt = A.get('/manifest.json')
+    if st == 200:
+        A.check('manifest.json present', True)
+        try:
+            manifest = json.loads(m_txt)
+            icons = manifest.get('icons') or []
+            sizes = {str(ic.get('sizes') or '') for ic in icons if isinstance(ic, dict)}
+            srcs = {str(ic.get('src') or '') for ic in icons if isinstance(ic, dict)}
+            m_ok = (
+                manifest.get('display') == 'standalone'
+                and manifest.get('start_url') == '/'
+                and '192x192' in sizes
+                and '512x512' in sizes
+                and '/assets/icon.svg' in srcs
+            )
+            A.check('manifest.json valid contract', m_ok,
+                    '' if m_ok else f"display={manifest.get('display')} start_url={manifest.get('start_url')} sizes={sorted(sizes)}")
+        except Exception as exc:
+            A.check('manifest.json valid contract', False, str(exc))
+    elif A.mode == 'artifact':
+        A.check('manifest.json present', False, f'status {st}')
+    else:
+        A.warn('manifest.json reachable', f'status {st}')
+    for icon_path in ('/assets/icon-192.png', '/assets/icon-512.png', '/assets/icon.svg'):
+        ist = A.exists(icon_path)
+        if A.mode == 'artifact':
+            A.check(f'pwa icon {icon_path}', ist == 200, '' if ist == 200 else f'status {ist}')
+        elif ist == 200:
+            A.check(f'pwa icon {icon_path}', True)
+        else:
+            A.warn(f'pwa icon {icon_path}', f'status {ist}')
+    # 18 PWA sw.js
+    st, sw_txt = A.get('/sw.js')
+    if st == 200:
+        A.check('sw.js present', True)
+        sw_low = sw_txt.lower()
+        forbidden = [tok for tok in ('workbox', 'pushmanager', 'notification', 'syncmanager', 'periodicsync', 'backgroundsync') if tok in sw_low]
+        sw_ok = ('network_snapshot.json' in sw_txt) and ('You are offline' in sw_txt) and not forbidden
+        A.check('sw.js valid contract', sw_ok,
+                '' if sw_ok else f"forbidden={forbidden} has_snap={'network_snapshot.json' in sw_txt} has_offline={'You are offline' in sw_txt}")
+    elif A.mode == 'artifact':
+        A.check('sw.js present', False, f'status {st}')
+    else:
+        A.warn('sw.js reachable', f'status {st}')
+    # 19 robots.txt
+    st, robots_txt = A.get('/robots.txt')
+    if st == 200:
+        A.check('robots.txt present', True)
+        A.check('robots.txt sitemap directive', f'Sitemap: {dom}/sitemap.xml' in robots_txt)
+    elif A.mode == 'artifact':
+        A.check('robots.txt present', False, f'status {st}')
+    else:
+        A.warn('robots.txt reachable', f'status {st}')
     return A
 
 
